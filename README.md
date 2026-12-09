@@ -26,8 +26,28 @@
 3. 右键桌面小猫 → 切换到 **「互动」** 标签 → 点击 **`+ 添加技能`** → 粘贴技能码一键安装；
 4. 打开技能开关即可持续运行，随时点击查看或生成高清战绩图。
 
-## 提交你的开源技能（PR 指南）
+## 技能投稿指南（GitHub / 腾讯云 CNB 均可）
 
-1. 在 `skills/<your-skill-id>/` 下创建 `manifest.json`、`icon.svg`、`index.html`、`style.css`、`skill.js`、`README.md`；
-2. 运行 `node scripts/build-skills.mjs` 进行安全扫描与打包校验；
-3. 提交 Pull Request，审核通过合入 `main` 后会自动同步至官网 `/skills/` 与腾讯云 CNB 国内镜像。
+支持通过以下任意一种渠道投稿，审核合入后会双向同步至官网 `kurocat.org/skills/`、腾讯云 CNB 镜像与 GitHub：
+
+- **GitHub 投稿（国际主仓）**：Fork 本仓库，在 `skills/<skill-id>/` 下新增文件并发起 [Pull Request](https://github.com/qianyiai/KuroCat-Skills/pulls)；若只有创意或源码压缩包，也可以直接提 [Issue](https://github.com/qianyiai/KuroCat-Skills/issues)。
+- **腾讯云 CNB 投稿（国内直连免梯子）**：在 [`cnb.cool/kurocat/KuroCat`](https://cnb.cool/kurocat/KuroCat/-/tree/skills-mirror) 的 `skills-mirror` 分支提交 [Pull Request](https://cnb.cool/kurocat/KuroCat/-/pulls)，或在 [CNB Issues](https://cnb.cool/kurocat/KuroCat/-/issues) 附上技能源码与说明。
+
+### 投稿须遵循的规则与红线
+
+1. **开源与安全红线（一票否决）**：
+   - 采用 MIT 等开源协议，禁止提交混淆、加密或压缩后的不可读代码，须包含清晰的 `README.md` 隐私说明；
+   - 严格纯离线零外网沙箱（`connect-src 'none'`），禁止 `fetch`、`XMLHttpRequest`、`WebSocket`、`EventSource`、`sendBeacon`、外链 `<script|link|iframe>`、`eval`、`new Function`、`__TAURI__`、`document.cookie`、`localStorage` / `sessionStorage`；
+   - `icon.svg` 禁止包含 `<script>` 或 `on*` 事件属性；严禁记录按键内容、夹带广告或诱导打赏/付费。
+2. **目录结构、命名与体积限制**：
+   - 目录 `skills/<skill-id>/` 必须与 `manifest.id` 一致（`^[a-z0-9][a-z0-9-]{2,48}$`），包含 `manifest.json`、`icon.svg`、`index.html`、`style.css`、`skill.js`、`README.md`；
+   - 技能码 `code` 全局唯一，须符合 `^KCS-[A-Z0-9-]{3,32}$`（如 `KCS-DAILY-STATS`）；
+   - `schemaVersion: 1`、`apiVersion: 1`，标准 SemVer `version` 与 `minClientVersion`（如 `5.2.3`）；
+   - `index.html` 须显式引用 `./style.css` 与 `./skill.js`；单个打包产物上限 **512 KB**，单技能隔离存储上限 **64 KB**。
+3. **最小权限白名单**：仅可按需申请 `activity.daily_stats`、`pet.snapshot`、`pet.meta`、`storage.local`、`image.export`、`pet.reminder`（将在客户端详情页公示给用户）。
+4. **提交前本地自检**：
+   ```bash
+   node scripts/build-skills.mjs --check
+   npm run build
+   ```
+   确认零报错后，在 PR / Issue 中附上功能简介、截图及权限说明即可。
