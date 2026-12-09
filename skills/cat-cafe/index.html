@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KuroCat Cat Café · 咖啡单与拉花图鉴</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="cafe-card">
+      <header class="cafe-head">
+        <div>
+          <span class="cafe-pill">KCS-CAT-CAFE · 3D 透明吧台</span>
+          <h1 id="cafe-title">猫猫咖啡厅配方图鉴</h1>
+          <p id="cafe-sub" class="cafe-sub">在右键「互动」→「✨ 互动技能」里直接点「猫猫咖啡厅」即可进入 3D 桌面吧台</p>
+        </div>
+        <div class="cat-avatar-box">
+          <img id="cat-snap" alt="Active KuroCat" hidden />
+          <span id="cat-fallback" class="cat-fallback">☕</span>
+        </div>
+      </header>
+
+      <section class="guide-box">
+        <div class="guide-row"><b>🪑 挂机手冲：</b>进入 3D 吧台后小猫自动慢享磨豆 → 手冲 → 拉花 → 出杯，打字轻度加速。</div>
+        <div class="guide-row"><b>🎨 介入拉花：</b>带 🎨 的 5 款饮品拉花时点杯子或「🎨 拉花」按钮，放大亲手画并印到 3D 杯面。</div>
+        <div class="guide-row"><b>😋 点杯品尝：</b>做好的咖啡自动摆到右侧木托盘（最多 3 杯），点哪杯小猫就端起喝哪杯，喝完继续做。</div>
+      </section>
+
+      <section class="menu-section">
+        <div class="menu-head">
+          <span id="menu-heading">12 款特调饮品（含 5 款招牌拉花）</span>
+          <span class="menu-tag">100% 离线</span>
+        </div>
+        <div id="drink-grid" class="drink-grid"></div>
+      </section>
+    </main>
+    <script src="./skill.js"></script>
+  </body>
+</html>

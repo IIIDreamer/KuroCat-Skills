@@ -1,0 +1,177 @@
+:root {
+  color-scheme: dark;
+  --bg: #17110d;
+  --card: #221811;
+  --border: rgba(242, 198, 125, 0.28);
+  --ink: #fff6e8;
+  --muted: #cbb499;
+  --accent: #f59e0b;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif;
+  background: radial-gradient(circle at top, #2a1d14 0%, var(--bg) 72%);
+  color: var(--ink);
+  min-height: 100vh;
+  padding: 14px;
+}
+
+.cafe-card {
+  max-width: 440px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cafe-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: var(--card);
+  border: 1px solid var(--border);
+}
+
+.cafe-pill {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #fde68a;
+  background: rgba(245, 158, 11, 0.16);
+  border: 1px solid rgba(245, 158, 11, 0.42);
+  border-radius: 999px;
+  padding: 2px 8px;
+  margin-bottom: 6px;
+}
+
+h1 {
+  font-size: 17px;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.cafe-sub {
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.cat-avatar-box {
+  width: 68px;
+  height: 68px;
+  flex-shrink: 0;
+  border-radius: 14px;
+  background: rgba(255, 245, 230, 0.06);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.cat-avatar-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.cat-fallback {
+  font-size: 28px;
+}
+
+.guide-box {
+  padding: 11px 13px;
+  border-radius: 14px;
+  background: rgba(255, 244, 228, 0.04);
+  border: 1px solid rgba(242, 198, 125, 0.18);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 11.5px;
+  line-height: 1.48;
+  color: #eedcc4;
+}
+
+.guide-row b {
+  color: #fde68a;
+}
+
+.menu-section {
+  padding: 12px;
+  border-radius: 16px;
+  background: var(--card);
+  border: 1px solid var(--border);
+}
+
+.menu-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 800;
+  color: #fde6be;
+  margin-bottom: 10px;
+}
+
+.menu-tag {
+  font-size: 10px;
+  font-weight: 700;
+  color: #c6f432;
+  background: rgba(198, 244, 50, 0.12);
+  border: 1px solid rgba(198, 244, 50, 0.35);
+  border-radius: 999px;
+  padding: 2px 8px;
+}
+
+.drink-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.drink-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 8px 9px;
+  border-radius: 11px;
+  background: rgba(255, 244, 230, 0.05);
+  border: 1px solid rgba(255, 236, 208, 0.1);
+}
+
+.drink-item.has-art {
+  border-color: rgba(245, 184, 108, 0.38);
+  background: rgba(245, 158, 11, 0.08);
+}
+
+.drink-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.drink-art-badge {
+  font-size: 10px;
+  font-weight: 700;
+  color: #fbbf24;
+  white-space: nowrap;
+}
+
+.drink-note {
+  font-size: 10.5px;
+  color: var(--muted);
+  line-height: 1.35;
+}

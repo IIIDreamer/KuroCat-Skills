@@ -5,6 +5,88 @@
   "skills": [
     {
       "schemaVersion": 1,
+      "id": "cat-cafe",
+      "code": "KCS-CAT-CAFE",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minClientVersion": "5.2.3",
+      "author": "KuroCat Official",
+      "authorUrl": "https://github.com/qianyiai",
+      "license": "MIT",
+      "official": true,
+      "featured": true,
+      "category": "companion",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "offlineOnly": true,
+      "permissions": [
+        "pet.meta",
+        "pet.snapshot",
+        "storage.local"
+      ],
+      "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-cafe",
+      "window": {
+        "width": 460,
+        "height": 640,
+        "resizable": true,
+        "minWidth": 380,
+        "minHeight": 520
+      },
+      "name": {
+        "zh-CN": "猫猫咖啡厅",
+        "zh-TW": "貓貓咖啡廳",
+        "en-US": "Cat Café Barista",
+        "ja-JP": "ねこカフェバリスタ",
+        "ko-KR": "고양이 카페 바리스타",
+        "es-ES": "Cafetería de Gatos",
+        "pt-BR": "Cafeteria do Gato",
+        "ru-RU": "Котокафе Бариста",
+        "de-DE": "Katzen-Café Barista"
+      },
+      "tagline": {
+        "zh-CN": "无缝切入 3D 透明木质吧台挂机手冲，5 款招牌拉花可放大亲手画，右侧 3 杯点哪杯喝哪杯",
+        "zh-TW": "無縫切入 3D 透明木質吧台掛機手沖，5 款招牌拉花可放大親手畫，右側 3 杯點哪杯喝哪杯",
+        "en-US": "Seamless 3D desktop café counter: idle pour-over, 5 interactive zoomed latte arts & 3 clickable cups to sip",
+        "ja-JP": "3D透過カウンターで自動ハンドドリップ＆拡大ラテアート体験、右トレイの3杯をクリックで試飲",
+        "ko-KR": "3D 투명 바 테이블 자동 핸드드립 · 5종 확대 라떼아트 · 오른쪽 3잔 클릭 시음",
+        "es-ES": "Barra 3D transparente en tu escritorio: café automático, 5 artes latte interactivos y 3 tazas para beber",
+        "pt-BR": "Balcão 3D transparente no desktop: preparo automático, 5 latte arts interativas e 3 xícaras clicáveis",
+        "ru-RU": "Прозрачная 3D-кофейня на рабочем столе: автоприготовление, 5 латте-артов и 3 чашки для дегустации",
+        "de-DE": "Transparente 3D-Desktop-Kaffeebar: entspanntes Aufbrühen, 5 interaktive Latte-Arts & 3 klickbare Tassen"
+      },
+      "description": {
+        "zh-CN": "点击即可收起桌面键盘，让你当前正在养的 3D 猫咪戴上贝雷帽与猫爪围裙，站在透明木质吧台后自动慢享磨豆、手冲与拉花（打字轻度加速，不打字也能安心挂机）。包含 12 款特调与 5 款高辨识度招牌拉花（肉垫猫爪、小黑猫、双层甜心、金桂郁金香、星月猫咪），拉花期间点击可放大杯面亲手倒奶泡/雕花并直接印到 3D 杯子上；做好的咖啡自动摆到右侧木托盘（最多 3 杯），点哪一杯小猫就双爪端起来喝哪一杯，喝完继续做！内置纯离线细雨/呼噜/壁炉白噪音。",
+        "zh-TW": "點擊即可收起桌面鍵盤，讓你目前正在養的 3D 貓咪戴上貝雷帽與貓爪圍裙，站在透明木質吧台後自動慢享磨豆、手沖與拉花。內含 12 款特調與 5 款招牌拉花，拉花期間可放大親手畫並直接印在 3D 杯子上；做好的咖啡擺到右側木托盤（最多 3 杯），點哪杯就端起來喝哪杯。",
+        "en-US": "Replaces your desktop keyboard with a transparent 3D wooden café counter where your active cat wears a plush beret & paw apron to autonomously grind, pour, and create latte art. Features 12 specialty drinks, 5 vivid signature latte arts with an optional zoomed-in interactive pouring studio whose artwork bakes straight onto the 3D mug, a right-side 3-cup serving tray (click any cup to watch your cat sip it!), and pure offline rain/purr/fire ambience.",
+        "ja-JP": "キーボードを隠して3D木製カウンターを展開。愛猫がベレー帽とエプロン姿で自動的に豆挽き・ハンドドリップ・ラテアートを行います。12種のドリンクと5種の特製ラテアート（拡大手描き対応）、右トレイ最大3杯のクリック試飲、オフライン環境音付き。",
+        "ko-KR": "데스크톱 키보드를 숨기고 3D 원목 바 테이블을 펼쳐 내 고양이가 베레모와 앞치마를 쓰고 12종 특제 음료를 자동 추출합니다. 5종 시그니처 라떼아트 확대 손그림과 오른쪽 3잔 클릭 시음, 오프라인 백색소음을 지원합니다.",
+        "es-ES": "Oculta el teclado y despliega una barra 3D transparente donde tu gato prepara 12 bebidas especiales, 5 diseños de arte latte con estudio interactivo ampliado, bandeja de 3 tazas clicables para que beba y sonido ambiente sin conexión.",
+        "pt-BR": "Esconde o teclado e abre um balcão 3D transparente onde seu gato prepara 12 bebidas especiais, 5 latte arts com estúdio ampliado interativo, bandeja direita com 3 xícaras clicáveis e ruído branco offline.",
+        "ru-RU": "Скрывает клавиатуру и открывает прозрачную 3D-кофейню: ваш кот сам готовит 12 напитков, 5 видов латте-арта с увеличенным интерактивным холстом, ставит до 3 чашек справа (нажмите на любую — кот выпьет её) и включает офлайн-амбиент.",
+        "de-DE": "Blendet die Tastatur aus und öffnet eine transparente 3D-Holztheke: Deine Katze brüht 12 Spezialitäten, erstellt 5 Latte-Arts mit vergrößertem Zeichenstudio, stellt bis zu 3 Tassen rechts bereit (anklicken zum Trinken) und bietet Offline-Ambience."
+      },
+      "privacyNote": {
+        "zh-CN": "100% 纯本地离线运行：零网络请求，所有饮品图鉴与托盘进度仅保存在本地，输密码时自动隐藏保护隐私，绝不记录任何按键内容。",
+        "zh-TW": "100% 純本地離線運行：零網路請求，所有飲品圖鑑與托盤進度僅保存在本地，輸密碼時自動隱藏保護隱私，絕不記錄任何按鍵內容。",
+        "en-US": "100% local & offline: zero network requests, all drink counts & tray slots stay locally on your device, auto-pauses in password fields, and never logs key contents.",
+        "ja-JP": "完全ローカル・オフライン動作：通信ゼロ、記録はすべてローカル保存、パスワード入力時は自動一時停止しキー内容は一切記録しません。",
+        "ko-KR": "100% 로컬 오프라인 실행: 네트워크 통신 없음, 모든 기록은 로컬에만 저장되며 비밀번호 입력 시 자동 일시정지됩니다.",
+        "es-ES": "100% local y sin conexión: cero solicitudes de red, todos los datos se guardan localmente y se pausa en campos de contraseña.",
+        "pt-BR": "100% local e offline: zero requisições de rede, dados salvos apenas localmente e pausa automática em campos de senha.",
+        "ru-RU": "100% локально и офлайн: никаких сетевых запросов, данные хранятся локально, автопауза при вводе паролей.",
+        "de-DE": "100% lokal & offline: keine Netzwerkverbindungen, alle Daten bleiben lokal und pausieren automatisch in Passwortfeldern."
+      },
+      "sourcePath": "skills/cat-cafe",
+      "packFile": "packs/cat-cafe@1.0.0.kcskill.json",
+      "packSha256": "c980821cd6aaea51ccbd95d10b558223de4f9e1504f9964165bad397e2b18731",
+      "packBytes": 18217,
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M5 10h11v5.5a4.5 4.5 0 0 1-4.5 4.5h-2A4.5 4.5 0 0 1 5 15.5V10z\" fill=\"rgba(245,184,108,0.22)\"/>\n  <path d=\"M16 11.5h2a2.5 2.5 0 0 1 0 5h-2\"/>\n  <path d=\"M4 21h14\"/>\n  <path d=\"M8.2 7c0-1.1.9-1.5.9-2.6\"/>\n  <path d=\"M12.2 7c0-1.1.9-1.5.9-2.6\"/>\n</svg>"
+    },
+    {
+      "schemaVersion": 1,
       "id": "daily-typing-report",
       "code": "KCS-DAILY-STATS",
       "version": "1.0.5",
