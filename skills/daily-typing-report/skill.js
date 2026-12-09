@@ -92,7 +92,7 @@
       privacy: '🔒 纯本地统计 · 输密码自动暂停',
       pausedBanner: '统计开关已暂停，请在右键菜单「互动」中重新开启此技能。',
       poseExhausted: '累瘫',
-      poseCurrent: '实时',
+      poseCurrent: '当前',
       poseHappy: '开心',
       demoOn: '示例预览',
       demoBtnShow: '预览示例曲线',
@@ -207,7 +207,7 @@
   var state = {
     lang: 'zh',
     theme: 'lavender',
-    pose: 'exhausted',
+    pose: 'current',
     todayDate: '',
     selectedDate: '',
     day: null,
@@ -334,29 +334,34 @@
     var wrap = $('cat-fallback-art');
     if (!wrap) return;
     wrap.innerHTML =
-      '<svg viewBox="0 0 280 175" width="240" height="150" fill="none" xmlns="http://www.w3.org/2000/svg">' +
-      '<rect x="28" y="114" width="224" height="44" rx="14" fill="#f7eedd" stroke="#dccbb1" stroke-width="2.5"/>' +
-      '<rect x="44" y="123" width="24" height="12" rx="4" fill="#c7b2e8"/>' +
-      '<rect x="74" y="123" width="20" height="12" rx="4" fill="#fffaf0"/>' +
-      '<rect x="100" y="123" width="20" height="12" rx="4" fill="#fffaf0"/>' +
-      '<rect x="126" y="123" width="20" height="12" rx="4" fill="#fffaf0"/>' +
-      '<rect x="152" y="123" width="20" height="12" rx="4" fill="#fffaf0"/>' +
-      '<rect x="178" y="123" width="20" height="12" rx="4" fill="#fffaf0"/>' +
-      '<rect x="204" y="123" width="32" height="12" rx="4" fill="#c7b2e8"/>' +
-      '<rect x="86" y="140" width="96" height="11" rx="4.5" fill="#bca4e6"/>' +
-      '<path d="M196 105C228 96 244 106 246 121C248 134 235 138 225 132" stroke="#393242" stroke-width="14" stroke-linecap="round"/>' +
-      '<ellipse cx="152" cy="94" rx="64" ry="38" fill="#3a3344"/>' +
-      '<path d="M74 68L68 32C67 26 75 23 79 27L103 48Z" fill="#3a3344"/>' +
-      '<path d="M77 61L74 39L93 52Z" fill="#d9b2e5"/>' +
-      '<path d="M142 52L166 24C171 19 179 23 178 30L172 68Z" fill="#3a3344"/>' +
-      '<path d="M149 52L169 32L166 59Z" fill="#d9b2e5"/>' +
-      '<ellipse cx="122" cy="84" rx="52" ry="38" fill="#433b4e"/>' +
-      '<path d="M98 89C104 95 113 95 119 89" stroke="#1f1a28" stroke-width="3.6" stroke-linecap="round"/>' +
-      '<path d="M129 89C135 95 144 95 150 89" stroke="#1f1a28" stroke-width="3.6" stroke-linecap="round"/>' +
-      '<ellipse cx="124" cy="96" rx="4.5" ry="3" fill="#e59db8"/>' +
-      '<ellipse cx="82" cy="119" rx="16" ry="12" fill="#3a3344"/>' +
-      '<ellipse cx="164" cy="119" rx="16" ry="12" fill="#3a3344"/>' +
-      '<path d="M62 88H76M64 96H77M169 88H183M168 96H181" stroke="#c8bcd9" stroke-width="2.4" stroke-linecap="round"/>' +
+      '<svg viewBox="0 0 280 210" width="236" height="176" fill="none" xmlns="http://www.w3.org/2000/svg">' +
+      '<ellipse cx="42" cy="176" rx="18" ry="12" fill="#f3f2ee" stroke="#d5d3cc" stroke-width="2"/>' +
+      '<line x1="42" y1="164" x2="42" y2="175" stroke="#bcb9b0" stroke-width="1.6"/>' +
+      '<rect x="66" y="156" width="194" height="40" rx="10" fill="#23252c" stroke="#363945" stroke-width="2"/>' +
+      '<rect x="75" y="163" width="24" height="11" rx="3" fill="#e88a2a"/>' +
+      '<rect x="103" y="163" width="18" height="11" rx="3" fill="#f5f3ec"/>' +
+      '<rect x="125" y="163" width="18" height="11" rx="3" fill="#f5f3ec"/>' +
+      '<rect x="147" y="163" width="18" height="11" rx="3" fill="#f5f3ec"/>' +
+      '<rect x="169" y="163" width="18" height="11" rx="3" fill="#f5f3ec"/>' +
+      '<rect x="191" y="163" width="18" height="11" rx="3" fill="#f5f3ec"/>' +
+      '<rect x="213" y="163" width="18" height="11" rx="3" fill="#f5f3ec"/>' +
+      '<rect x="235" y="163" width="17" height="11" rx="3" fill="#e88a2a"/>' +
+      '<rect x="106" y="178" width="96" height="10" rx="3.5" fill="#f5f3ec"/>' +
+      '<path d="M196 132C225 129 246 116 257 98" stroke="#1b1c20" stroke-width="13" stroke-linecap="round"/>' +
+      '<path d="M98 62C98 34 114 26 146 26C178 26 194 34 194 62C202 88 206 112 200 138C194 156 176 162 146 162C116 162 98 156 92 138C86 112 90 88 98 62Z" fill="#1b1c20"/>' +
+      '<path d="M104 42L112 12C114 7 121 7 124 12L134 32Z" fill="#1b1c20"/>' +
+      '<path d="M188 42L180 12C178 7 171 7 168 12L158 32Z" fill="#1b1c20"/>' +
+      '<ellipse cx="129" cy="60" rx="13.5" ry="15" fill="#c8f538"/>' +
+      '<ellipse cx="163" cy="60" rx="13.5" ry="15" fill="#c8f538"/>' +
+      '<ellipse cx="129" cy="60" rx="6.5" ry="9.5" fill="#121316"/>' +
+      '<ellipse cx="163" cy="60" rx="6.5" ry="9.5" fill="#121316"/>' +
+      '<circle cx="132" cy="55" r="2.6" fill="#ffffff" opacity="0.9"/>' +
+      '<circle cx="166" cy="55" r="2.6" fill="#ffffff" opacity="0.9"/>' +
+      '<path d="M88 73H104M88 79H103M188 73H204M189 79H204" stroke="#858894" stroke-width="2" stroke-linecap="round"/>' +
+      '<path d="M100 84Q146 102 192 84" stroke="#d9382e" stroke-width="6" stroke-linecap="round"/>' +
+      '<circle cx="146" cy="98" r="6" fill="#f5c842" stroke="#d19a1c" stroke-width="1.5"/>' +
+      '<ellipse cx="116" cy="156" rx="14" ry="9" fill="#1b1c20"/>' +
+      '<ellipse cx="176" cy="156" rx="14" ry="9" fill="#1b1c20"/>' +
       '</svg>';
   }
 
@@ -765,27 +770,32 @@
     ctx.textBaseline = 'middle';
     ctx.fillText('KuroCat', 132, 92);
 
-    // Mini cat silhouette next to brand
+    // Mini classic KuroCat icon with iconic lime eyes next to brand
     ctx.save();
     ctx.translate(64, 68);
     ctx.scale(1.65, 1.65);
-    ctx.fillStyle = themeObj.brandFill;
+    ctx.fillStyle = '#1b1c20';
     ctx.beginPath();
     ctx.moveTo(7, 11);
-    ctx.lineTo(9.8, 3.8);
+    ctx.lineTo(9.8, 3.6);
     ctx.lineTo(14.5, 8.1);
     ctx.lineTo(21.5, 8.1);
-    ctx.lineTo(26.2, 3.8);
+    ctx.lineTo(26.2, 3.6);
     ctx.lineTo(29, 11);
-    ctx.quadraticCurveTo(32, 16, 29, 21);
-    ctx.quadraticCurveTo(18, 26, 7, 21);
+    ctx.quadraticCurveTo(32, 16, 29, 21.5);
+    ctx.quadraticCurveTo(18, 26.5, 7, 21.5);
     ctx.quadraticCurveTo(4, 16, 7, 11);
     ctx.closePath();
     ctx.fill();
-    ctx.fillStyle = '#ffffff';
+    ctx.fillStyle = '#c8f538';
     ctx.beginPath();
-    ctx.arc(14.2, 14.8, 1.45, 0, Math.PI * 2);
-    ctx.arc(21.8, 14.8, 1.45, 0, Math.PI * 2);
+    ctx.ellipse(13.8, 15.2, 3.0, 3.3, 0, 0, Math.PI * 2);
+    ctx.ellipse(22.2, 15.2, 3.0, 3.3, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = '#121316';
+    ctx.beginPath();
+    ctx.ellipse(13.8, 15.3, 1.4, 2.0, 0, 0, Math.PI * 2);
+    ctx.ellipse(22.2, 15.3, 1.4, 2.0, 0, 0, Math.PI * 2);
     ctx.fill();
     ctx.restore();
 

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "daily-typing-report",
   "code": "KCS-DAILY-STATS",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "apiVersion": 1,
   "minClientVersion": "5.2.3",
   "author": "KuroCat Official",
