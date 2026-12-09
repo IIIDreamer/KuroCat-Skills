@@ -2,7 +2,7 @@
 
 > **官方网站**：[https://kurocat.org/skills/](https://kurocat.org/skills/)（谨防仿冒站 `kurocat.net`）
 > **客户端主仓库**：[https://github.com/qianyiai/KuroCat](https://github.com/qianyiai/KuroCat)
-> **国内加速镜像（腾讯云 CNB）**：[https://cnb.cool/kurocat/KuroCat-Skills](https://cnb.cool/kurocat/KuroCat-Skills)
+> **国内加速镜像（腾讯云 CNB）**：[https://cnb.cool/kurocat/KuroCat/-/tree/skills-mirror](https://cnb.cool/kurocat/KuroCat/-/tree/skills-mirror)
 
 这里是 **KuroCat 桌面小黑猫** 的官方开放技能仓库。所有上架技能均 **100% 源码公开、可审计、默认纯离线沙箱运行**。
 
