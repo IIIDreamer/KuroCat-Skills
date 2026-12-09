@@ -843,9 +843,9 @@
     }
 
     // Two metric cards
-    var cardY = 318;
+    var cardY = 298;
     var cardW = 454;
-    var cardH = 148;
+    var cardH = 140;
     var gap = 36;
     var leftX = (W - cardW * 2 - gap) / 2;
     var rightX = leftX + cardW + gap;
@@ -866,24 +866,24 @@
       ctx.font = '600 26px -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif';
       ctx.textAlign = 'left';
       ctx.textBaseline = 'top';
-      ctx.fillText(cards[c].label, cards[c].x + 34, cardY + 26);
+      ctx.fillText(cards[c].label, cards[c].x + 34, cardY + 22);
 
       ctx.fillStyle = themeObj.accentPrimary;
-      ctx.font = '800 62px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
-      ctx.fillText(cards[c].val, cards[c].x + 34, cardY + 64);
+      ctx.font = '800 60px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+      ctx.fillText(cards[c].val, cards[c].x + 34, cardY + 60);
     }
 
-    // Cat center area (Y: 486..898)
-    var catBoxX = 90;
-    var catBoxY = 486;
-    var catBoxW = 900;
-    var catBoxH = 412;
+    // Cat center area — generously scaled hero showcase (Y: 454..952)
+    var catBoxX = 50;
+    var catBoxY = 454;
+    var catBoxW = 980;
+    var catBoxH = 498;
 
     // Soft ground shadow under cat
     ctx.save();
     ctx.fillStyle = 'rgba(72, 52, 114, 0.16)';
     ctx.beginPath();
-    ctx.ellipse(W / 2, catBoxY + catBoxH - 22, 290, 26, 0, 0, Math.PI * 2);
+    ctx.ellipse(W / 2, catBoxY + catBoxH - 18, 330, 28, 0, 0, Math.PI * 2);
     ctx.fill();
     ctx.restore();
 
@@ -899,9 +899,9 @@
 
       // Efficiency chart container
       var chX = 68;
-      var chY = 924;
+      var chY = 964;
       var chW = W - 136;
-      var chH = 382;
+      var chH = 362;
       roundedRectPath(ctx, chX, chY, chW, chH, 30);
       ctx.fillStyle = themeObj.chartBg;
       ctx.fill();
@@ -913,17 +913,17 @@
       ctx.font = '700 30px -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif';
       ctx.textAlign = 'left';
       ctx.textBaseline = 'top';
-      ctx.fillText(d.curveTitle, chX + 34, chY + 26);
+      ctx.fillText(d.curveTitle, chX + 34, chY + 24);
 
       // Render high-res chart offscreen canvas
       var offChart = document.createElement('canvas');
       offChart.width = chW - 44;
-      offChart.height = 248;
+      offChart.height = 232;
       drawEfficiencyCurve(offChart, day, themeObj, -1, 2.15);
-      ctx.drawImage(offChart, chX + 22, chY + 72);
+      ctx.drawImage(offChart, chX + 22, chY + 68);
 
       // Legend at bottom of chart box
-      var legY = chY + chH - 36;
+      var legY = chY + chH - 34;
       ctx.font = '600 24px -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif';
       ctx.textBaseline = 'middle';
       ctx.textAlign = 'left';
@@ -959,7 +959,7 @@
       ctx.font = '600 30px -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif';
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
-      ctx.fillText(currentQuoteText(day), W / 2, 1368);
+      ctx.fillText(currentQuoteText(day), W / 2, 1380);
 
       return canvas.toDataURL('image/png');
     });
