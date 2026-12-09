@@ -145,18 +145,24 @@ html, body {
 .brand-mark {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 9px;
   color: var(--text-main);
 }
 
-.brand-cat-svg {
-  width: 28px;
-  height: 22px;
+.brand-logo-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
   display: block;
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: drop-shadow(0 3px 8px rgba(45, 32, 72, 0.14));
+  user-select: none;
+  pointer-events: none;
 }
 
 .brand-name {
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 800;
   letter-spacing: -0.02em;
 }
