@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KuroCat Daily Typing Report</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body data-theme="lavender">
+  <div class="app-shell">
+    <!-- Exportable Report Card Preview -->
+    <main class="report-card" id="report-card">
+      <div class="card-glow card-glow-top" aria-hidden="true"></div>
+      <div class="card-glow card-glow-bottom" aria-hidden="true"></div>
+
+      <header class="card-topbar">
+        <div class="brand-mark">
+          <svg class="brand-cat-svg" viewBox="0 0 36 28" fill="none" aria-hidden="true">
+            <path d="M7 11L9.5 4.2C9.9 3.2 11.2 3.1 11.8 4L14.5 8.1C15.6 7.8 16.8 7.7 18 7.7C19.2 7.7 20.4 7.8 21.5 8.1L24.2 4C24.8 3.1 26.1 3.2 26.5 4.2L29 11C30.4 12.6 31.2 14.6 31.2 16.9C31.2 21.6 26.3 24.4 18 24.4C9.7 24.4 4.8 21.6 4.8 16.9C4.8 14.6 5.6 12.6 7 11Z" fill="currentColor"/>
+            <path d="M10.4 8.6L11.3 6L13.1 8.5Z" fill="#d7b6f2" opacity="0.85"/>
+            <path d="M25.6 8.6L24.7 6L22.9 8.5Z" fill="#d7b6f2" opacity="0.85"/>
+            <circle cx="14.2" cy="14.8" r="1.45" fill="#fff"/>
+            <circle cx="21.8" cy="14.8" r="1.45" fill="#fff"/>
+            <rect x="4" y="21.4" width="28" height="4.8" rx="2.4" fill="#c7b7e8"/>
+            <rect x="7" y="22.7" width="4" height="2" rx="1" fill="#ffffff" opacity="0.8"/>
+            <rect x="12.5" y="22.7" width="11" height="2" rx="1" fill="#8b6ec7" opacity="0.7"/>
+            <rect x="25" y="22.7" width="4" height="2" rx="1" fill="#ffffff" opacity="0.8"/>
+          </svg>
+          <span class="brand-name">KuroCat</span>
+        </div>
+
+        <div class="date-switcher">
+          <button type="button" class="date-nav-btn" id="btn-prev-day" aria-label="Previous day">‹</button>
+          <span class="date-label" id="report-date">----</span>
+          <button type="button" class="date-nav-btn" id="btn-next-day" aria-label="Next day">›</button>
+        </div>
+      </header>
+
+      <section class="hero-head">
+        <h1 class="hero-title" id="hero-title">今日打字战绩</h1>
+        <div class="hero-badges">
+          <button type="button" class="rank-pill" id="rank-pill" title="点击查看近期个人榜">
+            <span id="rank-pill-text">第 1 名</span>
+          </button>
+          <span class="clockout-pill hidden" id="clockout-pill">已下班 18:00</span>
+          <span class="demo-pill hidden" id="demo-pill">示例预览</span>
+        </div>
+      </section>
+
+      <!-- Collapsible Mini Personal Leaderboard -->
+      <section class="leaderboard-drawer hidden" id="leaderboard-drawer">
+        <div class="leaderboard-head">
+          <span id="lb-title">近 30 天个人榜</span>
+          <button type="button" class="lb-close-btn" id="btn-lb-close">×</button>
+        </div>
+        <div class="leaderboard-list" id="leaderboard-list"></div>
+      </section>
+
+      <!-- Key & Click Metric Cards -->
+      <section class="metrics-grid">
+        <div class="metric-card">
+          <div class="metric-label" id="label-keys">按键次数</div>
+          <div class="metric-value" id="val-keys">0</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-label" id="label-clicks">鼠标点击</div>
+          <div class="metric-value" id="val-clicks">0</div>
+        </div>
+      </section>
+
+      <!-- Active User's Cat Stage -->
+      <section class="cat-stage" id="cat-stage">
+        <div class="cat-pose-toolbar" id="cat-pose-toolbar">
+          <button type="button" class="pose-chip active" data-pose="exhausted" id="pose-exhausted">累瘫</button>
+          <button type="button" class="pose-chip" data-pose="current" id="pose-current">实时</button>
+          <button type="button" class="pose-chip" data-pose="happy" id="pose-happy">开心</button>
+          <button type="button" class="pose-chip pose-refresh" id="btn-refresh-cat" title="重新抓拍当前猫咪">↻</button>
+        </div>
+        <div class="cat-visual-wrap">
+          <img id="cat-snapshot-img" class="cat-snapshot-img hidden" alt="Current KuroCat" draggable="false" />
+          <div id="cat-fallback-art" class="cat-fallback-art" aria-hidden="true"></div>
+          <div class="cat-shadow" aria-hidden="true"></div>
+        </div>
+        <div class="cat-caption hidden" id="cat-caption"></div>
+      </section>
+
+      <!-- Hourly Efficiency Curve -->
+      <section class="chart-card">
+        <div class="chart-head">
+          <span class="chart-title" id="chart-title">效率曲线 · 每小时</span>
+          <span class="chart-hover-readout" id="chart-hover-readout"></span>
+        </div>
+        <div class="chart-canvas-wrap">
+          <canvas id="curve-canvas" width="840" height="280"></canvas>
+        </div>
+        <div class="chart-legend">
+          <span class="legend-item">
+            <span class="legend-line legend-line-keys"></span>
+            <span id="legend-keys">按键次数</span>
+          </span>
+          <span class="legend-item">
+            <span class="legend-line legend-line-clicks"></span>
+            <span id="legend-clicks">鼠标点击</span>
+          </span>
+        </div>
+      </section>
+
+      <!-- Editable / Shuffleable Tagline -->
+      <footer class="quote-bar">
+        <button type="button" class="quote-text-btn" id="btn-quote" title="点击换一句吐槽文案">
+          <span id="quote-text">键盘还撑得住，猫咪先累瘫了。</span>
+        </button>
+      </footer>
+    </main>
+
+    <!-- Interactive Control Bar (Outside Poster Area) -->
+    <section class="control-dock">
+      <div class="status-strip hidden" id="tracking-paused-banner">
+        <span id="tracking-paused-text">统计开关已暂停，请在右键菜单「互动」中开启技能开关恢复统计。</span>
+      </div>
+
+      <!-- Clock-out & Workday Schedule Row -->
+      <div class="workday-bar">
+        <button type="button" class="clockout-btn" id="btn-clock-out">
+          <span class="clockout-btn-icon" aria-hidden="true">🚪</span>
+          <span id="btn-clock-out-label">手动下班打卡</span>
+        </button>
+        <button type="button" class="schedule-toggle-btn" id="btn-schedule-toggle" aria-expanded="false">
+          <span aria-hidden="true">⏰</span>
+          <span id="schedule-summary">下班时间 18:00</span>
+          <span class="caret" aria-hidden="true">▾</span>
+        </button>
+      </div>
+
+      <!-- Collapsible Workday Settings Panel -->
+      <div class="schedule-panel hidden" id="schedule-panel">
+        <div class="schedule-row">
+          <label class="switch-row" for="chk-workday-enabled">
+            <span id="lbl-workday-enable">开启每日下班提醒</span>
+            <input type="checkbox" id="chk-workday-enabled" />
+          </label>
+        </div>
+        <div class="schedule-row">
+          <label class="time-row" for="inp-clockout-time">
+            <span id="lbl-workday-time">下班时间</span>
+            <input type="time" id="inp-clockout-time" value="18:00" />
+          </label>
+        </div>
+        <div class="schedule-row">
+          <label class="switch-row" for="chk-workday-auto-open">
+            <span id="lbl-workday-auto-open">到点自动弹出今日战绩</span>
+            <input type="checkbox" id="chk-workday-auto-open" />
+          </label>
+        </div>
+      </div>
+
+      <!-- Export, Theme & Source Row -->
+      <div class="action-bar">
+        <button type="button" class="primary-action-btn" id="btn-copy-img">
+          <span id="lbl-copy-img">复制战绩图</span>
+        </button>
+        <button type="button" class="secondary-action-btn" id="btn-save-img">
+          <span id="lbl-save-img">保存高清 PNG</span>
+        </button>
+        <div class="theme-dots" role="group" aria-label="Theme">
+          <button type="button" class="theme-dot active" data-theme-pick="lavender" title="薰衣草紫"></button>
+          <button type="button" class="theme-dot" data-theme-pick="cream" title="奶油暖白"></button>
+          <button type="button" class="theme-dot" data-theme-pick="midnight" title="暗夜极客"></button>
+        </div>
+      </div>
+
+      <div class="footer-meta-row">
+        <button type="button" class="text-link-btn hidden" id="btn-toggle-demo">预览示例曲线</button>
+        <span class="privacy-pill" id="privacy-pill">🔒 纯本地统计 · 输密码自动暂停</span>
+        <button type="button" class="text-link-btn" id="btn-open-source">查看开源代码 ↗</button>
+      </div>
+
+      <div class="toast-bar hidden" id="toast-bar" role="status"></div>
+    </section>
+  </div>
+
+  <script src="./skill.js"></script>
+</body>
+</html>

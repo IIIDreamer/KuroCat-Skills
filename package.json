@@ -1,0 +1,11 @@
+{
+  "name": "kurocat-skills",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Official open-source skills repository for KuroCat desktop pet (https://kurocat.org/skills/)",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build-skills.mjs",
+    "verify": "node scripts/build-skills.mjs --check"
+  }
+}
