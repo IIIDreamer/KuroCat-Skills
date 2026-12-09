@@ -10,6 +10,10 @@ const SKILLS_DIR = path.join(ROOT, 'skills');
 const DIST_DIR = path.join(ROOT, 'dist');
 const PACKS_DIR = path.join(DIST_DIR, 'packs');
 const CHECK_ONLY = process.argv.includes('--check');
+const ONLY_ARG = process.argv.find((a) => a.startsWith('--only='));
+const ONLY_IDS = ONLY_ARG
+  ? new Set(ONLY_ARG.slice('--only='.length).split(',').map((s) => s.trim()).filter(Boolean))
+  : null;
 
 const ALLOWED_PERMISSIONS = new Set([
   'activity.daily_stats',
@@ -68,22 +72,21 @@ function buildBundleHtml(skillDir, html, css, js) {
 
 function main() {
   assert(fs.existsSync(SKILLS_DIR), `Missing skills directory: ${SKILLS_DIR}`);
-  const dirs = fs
+  let dirs = fs
     .readdirSync(SKILLS_DIR, { withFileTypes: true })
     .filter((d) => d.isDirectory())
     .map((d) => d.name)
     .sort();
+  if (ONLY_IDS) {
+    dirs = dirs.filter((d) => ONLY_IDS.has(d));
+  }
 
   assert(dirs.length > 0, 'No skills found under skills/');
-
-  if (!CHECK_ONLY) {
-    fs.rmSync(PACKS_DIR, { recursive: true, force: true });
-    fs.mkdirSync(PACKS_DIR, { recursive: true });
-  }
 
   const seenIds = new Set();
   const seenCodes = new Set();
   const registrySkills = [];
+  const pendingWrites = [];
 
   for (const dirName of dirs) {
     const skillDir = path.join(SKILLS_DIR, dirName);
@@ -150,7 +153,7 @@ function main() {
     const packFile = `packs/${manifest.id}@${manifest.version}.kcskill.json`;
 
     if (!CHECK_ONLY) {
-      fs.writeFileSync(path.join(DIST_DIR, packFile), packJson, 'utf8');
+      pendingWrites.push({ file: path.join(DIST_DIR, packFile), content: packJson });
     }
 
     registrySkills.push({
@@ -174,6 +177,11 @@ function main() {
   const registryJson = JSON.stringify(registry, null, 2) + '\n';
 
   if (!CHECK_ONLY) {
+    fs.rmSync(PACKS_DIR, { recursive: true, force: true });
+    fs.mkdirSync(PACKS_DIR, { recursive: true });
+    for (const item of pendingWrites) {
+      fs.writeFileSync(item.file, item.content, 'utf8');
+    }
     fs.writeFileSync(path.join(DIST_DIR, 'registry.json'), registryJson, 'utf8');
   }
   console.log(`[DONE] Built ${registrySkills.length} skill(s) successfully.`);
