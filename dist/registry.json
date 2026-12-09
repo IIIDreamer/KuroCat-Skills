@@ -7,10 +7,10 @@
       "schemaVersion": 1,
       "id": "cat-cafe",
       "code": "KCS-CAT-CAFE",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "apiVersion": 1,
       "minClientVersion": "5.2.3",
-      "author": "KuroCat Official",
+      "author": "谦一",
       "authorUrl": "https://github.com/qianyiai",
       "license": "MIT",
       "official": true,
@@ -80,19 +80,19 @@
         "de-DE": "100% lokal & offline: keine Netzwerkverbindungen, alle Daten bleiben lokal und pausieren automatisch in Passwortfeldern."
       },
       "sourcePath": "skills/cat-cafe",
-      "packFile": "packs/cat-cafe@1.0.0.kcskill.json",
-      "packSha256": "c980821cd6aaea51ccbd95d10b558223de4f9e1504f9964165bad397e2b18731",
-      "packBytes": 18217,
+      "packFile": "packs/cat-cafe@1.0.1.kcskill.json",
+      "packSha256": "5764c5814bcb4bda33f98ddab0a90975304015270e0ffe356ec28d5cd94786e7",
+      "packBytes": 18207,
       "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M5 10h11v5.5a4.5 4.5 0 0 1-4.5 4.5h-2A4.5 4.5 0 0 1 5 15.5V10z\" fill=\"rgba(245,184,108,0.22)\"/>\n  <path d=\"M16 11.5h2a2.5 2.5 0 0 1 0 5h-2\"/>\n  <path d=\"M4 21h14\"/>\n  <path d=\"M8.2 7c0-1.1.9-1.5.9-2.6\"/>\n  <path d=\"M12.2 7c0-1.1.9-1.5.9-2.6\"/>\n</svg>"
     },
     {
       "schemaVersion": 1,
       "id": "daily-typing-report",
       "code": "KCS-DAILY-STATS",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "apiVersion": 1,
       "minClientVersion": "5.2.3",
-      "author": "KuroCat Official",
+      "author": "谦一",
       "authorUrl": "https://github.com/qianyiai",
       "license": "MIT",
       "official": true,
@@ -165,9 +165,9 @@
         "de-DE": "100% lokal & offline: speichert nur stündliche Gesamtzahlen, pausiert bei Passwörtern, protokolliert keine Inhalte und sendet keine Daten."
       },
       "sourcePath": "skills/daily-typing-report",
-      "packFile": "packs/daily-typing-report@1.0.5.kcskill.json",
-      "packSha256": "9a3dc043946a49d771ed7478bfce7f1eb549e03265df1d323ec9ffb03a53e25e",
-      "packBytes": 110731,
+      "packFile": "packs/daily-typing-report@1.0.6.kcskill.json",
+      "packSha256": "134dd84dcdbdaf202122f7264ae656e03c435c91c4cc0cc5e0dd0e9133f13cc8",
+      "packBytes": 110721,
       "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"4\" />\n  <path d=\"M7 15.5l3-3.5 2.8 2.2L17 9.5\" />\n  <circle cx=\"17\" cy=\"9.5\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\" />\n</svg>"
     }
   ]
