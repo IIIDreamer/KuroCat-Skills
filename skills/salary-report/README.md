@@ -55,6 +55,12 @@
 > **桌面浮层版**（把工资条贴在猫头顶那种）：**双击小猫**显示 / 隐藏，单击只摸猫，不会误触。
 > 浮层版的参数没有单独的设置页了，改参数请用本技能面板里的「设置」页。
 
+## 作者与来源
+
+- **作者**：[@mizyukuatu](https://github.com/mizyukuatu)
+- **原始仓库**：[mizyukuatu/kurocat-salary](https://github.com/mizyukuatu/kurocat-salary)
+- **社区投稿**：[qianyiai/KuroCat-Skills#1](https://github.com/qianyiai/KuroCat-Skills/issues/1)
+
 ## 许可
 
 MIT
