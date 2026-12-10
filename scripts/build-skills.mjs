@@ -171,7 +171,7 @@ function main() {
   const registry = {
     schemaVersion: 1,
     repoUrl: 'https://github.com/qianyiai/KuroCat-Skills',
-    cnbMirrorUrl: 'https://cnb.cool/kurocat/KuroCat/-/tree/skills-mirror',
+    cnbMirrorUrl: 'https://cnb.cool/kurocat/KuroCat-Skills',
     skills: registrySkills,
   };
   const registryJson = JSON.stringify(registry, null, 2) + '\n';

@@ -1,8 +1,8 @@
 # KuroCat Skills（官方开源技能库）
 
 > **官方网站**：[https://kurocat.org/skills/](https://kurocat.org/skills/)（谨防仿冒站 `kurocat.net`）
-> **客户端主仓库**：[https://github.com/qianyiai/KuroCat](https://github.com/qianyiai/KuroCat)
-> **国内加速镜像（腾讯云 CNB）**：[https://cnb.cool/kurocat/KuroCat/-/tree/skills-mirror](https://cnb.cool/kurocat/KuroCat/-/tree/skills-mirror)
+> **客户端主仓库**：[https://github.com/qianyiai/KuroCat](https://github.com/qianyiai/KuroCat) · 国内镜像 [https://cnb.cool/kurocat/KuroCat](https://cnb.cool/kurocat/KuroCat)
+> **国内独立技能库（腾讯云 CNB）**：[https://cnb.cool/kurocat/KuroCat-Skills](https://cnb.cool/kurocat/KuroCat-Skills)
 
 这里是 **KuroCat 桌面小黑猫** 的官方开放技能仓库。所有上架技能均 **100% 源码公开、可审计、默认纯离线沙箱运行**。
 
@@ -18,6 +18,7 @@
 | 技能 | 技能码 | 说明 | 支持平台 | 源码 |
 | --- | --- | --- | --- | --- |
 | 📊 今日打字战绩 (`daily-typing-report`) | `KCS-DAILY-STATS` | 24 小时键鼠效率曲线 + 你的专属猫咪累瘫战绩图，支持个人历史榜、自定义下班时间提醒与手动下班打卡 | Windows / macOS / Linux | [skills/daily-typing-report](skills/daily-typing-report) |
+| ☕ 猫猫咖啡厅 (`cat-cafe`) | `KCS-CAT-CAFE` | 无缝切入 3D 透明木质吧台挂机手冲，12 款特调、5 款可放大亲手画招牌拉花、右侧 3 杯点哪杯喝哪杯与离线白噪音 | Windows / macOS / Linux | [skills/cat-cafe](skills/cat-cafe) |
 
 ## 如何使用
 
@@ -31,7 +32,7 @@
 支持通过以下任意一种渠道投稿，审核合入后会双向同步至官网 `kurocat.org/skills/`、腾讯云 CNB 镜像与 GitHub：
 
 - **GitHub 投稿（国际主仓）**：Fork 本仓库，在 `skills/<skill-id>/` 下新增文件并发起 [Pull Request](https://github.com/qianyiai/KuroCat-Skills/pulls)；若只有创意或源码压缩包，也可以直接提 [Issue](https://github.com/qianyiai/KuroCat-Skills/issues)。
-- **腾讯云 CNB 投稿（国内直连免梯子）**：在 [`cnb.cool/kurocat/KuroCat`](https://cnb.cool/kurocat/KuroCat/-/tree/skills-mirror) 的 `skills-mirror` 分支提交 [Pull Request](https://cnb.cool/kurocat/KuroCat/-/pulls)，或在 [CNB Issues](https://cnb.cool/kurocat/KuroCat/-/issues) 附上技能源码与说明。
+- **腾讯云 CNB 投稿（国内直连免梯子）**：Fork 独立技能库 [`cnb.cool/kurocat/KuroCat-Skills`](https://cnb.cool/kurocat/KuroCat-Skills) 并提交 [Pull Request](https://cnb.cool/kurocat/KuroCat-Skills/-/pulls)，或在 [CNB Issues](https://cnb.cool/kurocat/KuroCat-Skills/-/issues) 附上技能源码与说明。
 
 ### 投稿须遵循的规则与红线
 
