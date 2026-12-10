@@ -1,0 +1,262 @@
+:root {
+  --bg: #fdf9f3;
+  --card: #ffffff;
+  --card-2: #faf3e8;
+  --line: rgba(150, 116, 72, 0.16);
+  --text: #3a2c22;
+  --muted: #8b7a66;
+  --gold: #c8952f;
+  --gold-soft: #f3e2b6;
+  --accent: #c86a3f;
+  --ok: #3f9d7d;
+  --shadow: 0 18px 46px rgba(108, 78, 40, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 18px;
+  background: radial-gradient(120% 90% at 50% 0%, #fffcf4 0%, var(--bg) 58%, #f6ede0 100%);
+  color: var(--text);
+  font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+  min-height: 100vh;
+}
+
+.card {
+  max-width: 500px;
+  margin: 0 auto;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 18px;
+  box-shadow: var(--shadow);
+}
+
+.head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.pill {
+  display: inline-block;
+  font-size: 10px;
+  letter-spacing: 0.6px;
+  color: #96752f;
+  background: var(--gold-soft);
+  border-radius: 999px;
+  padding: 3px 8px;
+}
+
+h1 {
+  margin: 8px 0 2px;
+  font-size: 20px;
+  letter-spacing: 0.3px;
+}
+
+.sub {
+  margin: 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.cat-box {
+  width: 84px;
+  height: 84px;
+  flex: 0 0 auto;
+  border-radius: 18px;
+  background: linear-gradient(160deg, #fff8e8, #f7ecd9);
+  border: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+#cat-snap {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 4px;
+}
+
+.cat-fallback {
+  font-size: 30px;
+  line-height: 1;
+}
+
+.today {
+  display: flex;
+  gap: 8px;
+  margin: 14px 0 12px;
+}
+
+.cell {
+  flex: 1 1 0;
+  background: var(--card-2);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 10px 8px;
+  text-align: center;
+}
+
+.cell b {
+  display: block;
+  font-size: 19px;
+  color: #6b4a1e;
+  font-variant-numeric: tabular-nums;
+}
+
+.cell span {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.wall {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.badge {
+  position: relative;
+  border-radius: 16px;
+  padding: 11px 12px;
+  border: 1px solid var(--line);
+  background: var(--card-2);
+  overflow: hidden;
+}
+
+.badge.on {
+  background: linear-gradient(150deg, #fff6df, #fceac4);
+  border-color: rgba(200, 149, 47, 0.4);
+  box-shadow: 0 6px 16px rgba(200, 149, 47, 0.16);
+}
+
+.badge.off {
+  filter: grayscale(1);
+  opacity: 0.72;
+}
+
+.badge-top {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.badge-ico {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.badge-name {
+  font-size: 13px;
+  font-weight: 700;
+  color: #4b3419;
+}
+
+.badge-note {
+  margin: 6px 0 0;
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.badge-bar {
+  height: 5px;
+  background: rgba(150, 116, 72, 0.16);
+  border-radius: 3px;
+  overflow: hidden;
+  margin-top: 8px;
+}
+
+.badge-bar > i {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, #e8b54f, #c8952f);
+  border-radius: 3px;
+}
+
+.progress {
+  margin: 14px 0 12px;
+}
+
+.progress-head {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.progress-head .muted {
+  color: #9a8a75;
+}
+
+.bar {
+  height: 8px;
+  background: rgba(150, 116, 72, 0.14);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #e8b54f, #c86a3f);
+  border-radius: 5px;
+  transition: width 0.3s ease;
+}
+
+.foot {
+  border-top: 1px dashed var(--line);
+  padding-top: 12px;
+}
+
+.foot-row {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  border: none;
+  border-radius: 13px;
+  padding: 11px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-soft {
+  flex: 1 1 0;
+  color: #7a531f;
+  background: #faf1de;
+  border: 1px solid var(--line);
+  font-weight: 500;
+}
+
+.note {
+  margin: 10px 0 0;
+  font-size: 10px;
+  color: #a2917a;
+  text-align: center;
+}
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 26px;
+  transform: translateX(-50%);
+  background: rgba(58, 44, 34, 0.92);
+  color: #fff;
+  font-size: 12px;
+  padding: 9px 14px;
+  border-radius: 12px;
+  box-shadow: 0 10px 24px rgba(40, 28, 16, 0.26);
+  max-width: 86vw;
+  text-align: center;
+}

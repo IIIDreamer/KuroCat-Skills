@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>摸鱼倒计时 · KCS-SLACK-COUNTDOWN</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="card">
+      <header class="head">
+        <div class="head-text">
+          <span class="pill">KCS-SLACK-COUNTDOWN</span>
+          <h1 id="title">摸鱼倒计时</h1>
+          <p id="sub" class="sub">它还在这陪你，你就再摸十分钟</p>
+        </div>
+        <div class="cat-box">
+          <img id="cat-snap" alt="当前养的猫" hidden />
+          <span id="cat-fallback" class="cat-fallback">🐟</span>
+        </div>
+      </header>
+
+      <section class="clock">
+        <div id="countdown" class="countdown">06:00:00</div>
+        <div id="clock-label" class="clock-label">距离下班</div>
+      </section>
+
+      <section class="earn">
+        <div class="earn-head">
+          <span id="lbl-earned" class="earn-label">今天已挣</span>
+          <b id="earned" class="earned">¥0.00</b>
+        </div>
+        <div class="bar"><div id="earn-fill" class="bar-fill earn-fill" style="width: 0%"></div></div>
+        <p id="earn-tip" class="earn-tip">—</p>
+      </section>
+
+      <section class="settings">
+        <label class="field">
+          <span id="lbl-on" class="field-label">上班</span>
+          <input id="inp-on" type="time" value="09:00" step="60" />
+        </label>
+        <label class="field">
+          <span id="lbl-off" class="field-label">下班</span>
+          <input id="inp-off" type="time" value="18:00" step="60" />
+        </label>
+        <div class="quick" id="quick">
+          <button class="chip" data-time="17:30" type="button">17:30</button>
+          <button class="chip" data-time="18:00" type="button">18:00</button>
+          <button class="chip" data-time="18:30" type="button">18:30</button>
+        </div>
+      </section>
+
+      <section class="settings">
+        <label class="field">
+          <span id="lbl-salary" class="field-label">日薪</span>
+          <input id="inp-salary" type="number" value="300" step="0.01" min="0" inputmode="decimal" />
+        </label>
+        <div class="quick" id="quick-salary">
+          <button class="chip chip-salary" data-salary="300" type="button">300</button>
+          <button class="chip chip-salary" data-salary="500" type="button">500</button>
+          <button class="chip chip-salary" data-salary="800" type="button">800</button>
+        </div>
+      </section>
+
+      <section class="slack">
+        <div class="slack-head">
+          <span id="lbl-slack">摸鱼指数</span>
+          <b id="slack-value">0</b>
+        </div>
+        <div class="bar"><div id="slack-fill" class="bar-fill" style="width: 0%"></div></div>
+        <p id="slack-tip" class="slack-tip">—</p>
+      </section>
+
+      <section class="today">
+        <div class="cell"><b id="today-keys">0</b><span id="lbl-keys">今日击键</span></div>
+        <div class="cell"><b id="today-clicks">0</b><span id="lbl-clicks">今日点击</span></div>
+      </section>
+
+      <footer class="foot">
+        <div class="foot-row">
+          <button id="btn-png" class="btn btn-soft" type="button">保存摸鱼战报</button>
+        </div>
+        <p class="note">100% 本地离线 · 只读汇总次数 · 不记录你打了什么字 · 日薪只存在本机隔离存储</p>
+      </footer>
+    </main>
+    <div id="toast" class="toast" hidden></div>
+    <script src="./skill.js"></script>
+  </body>
+</html>

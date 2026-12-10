@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>猫咪番茄钟 · KCS-TOMATO-CLOCK</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="card">
+      <header class="head">
+        <div class="head-text">
+          <span class="pill">KCS-TOMATO-CLOCK</span>
+          <h1 id="title">猫咪番茄钟</h1>
+          <p id="sub" class="sub">专注一轮，它就陪你一轮</p>
+        </div>
+        <div class="cat-box">
+          <img id="cat-snap" alt="当前养的猫" hidden />
+          <span id="cat-fallback" class="cat-fallback">🍅</span>
+        </div>
+      </header>
+
+      <section class="ring-wrap">
+        <svg class="ring" viewBox="0 0 220 220" aria-hidden="true">
+          <circle class="ring-track" cx="110" cy="110" r="96" />
+          <circle id="ring-fill" class="ring-fill" cx="110" cy="110" r="96" />
+        </svg>
+        <div class="ring-center">
+          <div id="time" class="time">25:00</div>
+          <div id="phase" class="phase">待开始</div>
+        </div>
+      </section>
+
+      <section class="durations" id="durations">
+        <button class="chip" data-min="15" type="button">15 分钟</button>
+        <button class="chip is-on" data-min="25" type="button">25 分钟</button>
+        <button class="chip" data-min="45" type="button">45 分钟</button>
+      </section>
+
+      <section class="actions">
+        <button id="btn-start" class="btn btn-main" type="button">开始专注</button>
+        <button id="btn-reset" class="btn btn-ghost" type="button">重置</button>
+      </section>
+
+      <section class="stats">
+        <div class="stat">
+          <b id="rounds">0</b>
+          <span>今日完成轮</span>
+        </div>
+        <div class="stat">
+          <b id="minutes">0</b>
+          <span>今日专注分钟</span>
+        </div>
+        <div class="stat">
+          <b id="streak">0</b>
+          <span>连续专注天</span>
+        </div>
+      </section>
+
+      <footer class="foot">
+        <div class="foot-row">
+          <button id="btn-png" class="btn btn-soft" type="button">保存战绩图</button>
+          <button id="btn-copy" class="btn btn-soft" type="button">复制到剪贴板</button>
+        </div>
+        <p class="note">100% 本地离线 · 不联网 · 不记录你打了什么字</p>
+      </footer>
+    </main>
+    <div id="toast" class="toast" hidden></div>
+    <script src="./skill.js"></script>
+  </body>
+</html>

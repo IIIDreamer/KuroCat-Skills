@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>敲键成就徽章墙 · KCS-KEY-BADGES</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="card">
+      <header class="head">
+        <div class="head-text">
+          <span class="pill">KCS-KEY-BADGES</span>
+          <h1 id="title">敲键成就徽章墙</h1>
+          <p id="sub" class="sub">今天的每一次敲击，都算一枚勋章</p>
+        </div>
+        <div class="cat-box">
+          <img id="cat-snap" alt="当前养的猫" hidden />
+          <span id="cat-fallback" class="cat-fallback">🏅</span>
+        </div>
+      </header>
+
+      <section class="today">
+        <div class="cell">
+          <b id="today-keys">0</b>
+          <span id="lbl-keys">今日击键</span>
+        </div>
+        <div class="cell">
+          <b id="today-clicks">0</b>
+          <span id="lbl-clicks">今日点击</span>
+        </div>
+        <div class="cell">
+          <b id="unlocked-count">0/8</b>
+          <span id="lbl-unlocked">已解锁</span>
+        </div>
+      </section>
+
+      <section class="wall" id="wall"></section>
+
+      <section class="progress">
+        <div class="progress-head">
+          <span id="lbl-next">下一枚</span>
+          <span id="next-text" class="muted">—</span>
+        </div>
+        <div class="bar"><div id="bar-fill" class="bar-fill"></div></div>
+      </section>
+
+      <footer class="foot">
+        <div class="foot-row">
+          <button id="btn-png" class="btn btn-soft" type="button">保存徽章墙</button>
+          <button id="btn-copy" class="btn btn-soft" type="button">复制到剪贴板</button>
+        </div>
+        <p class="note">100% 本地离线 · 只读汇总次数 · 不记录你打了什么字</p>
+      </footer>
+    </main>
+    <div id="toast" class="toast" hidden></div>
+    <script src="./skill.js"></script>
+  </body>
+</html>

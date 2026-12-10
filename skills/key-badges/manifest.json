@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "key-badges",
+  "code": "KCS-KEY-BADGES",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "minClientVersion": "5.2.3",
+  "author": "半夏",
+  "license": "MIT",
+  "official": false,
+  "featured": false,
+  "category": "productivity",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "offlineOnly": true,
+  "permissions": [
+    "activity.daily_stats",
+    "pet.snapshot",
+    "pet.meta",
+    "storage.local",
+    "image.export"
+  ],
+  "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/key-badges",
+  "window": {
+    "width": 520,
+    "height": 740,
+    "resizable": true,
+    "minWidth": 430,
+    "minHeight": 620
+  },
+  "name": {
+    "zh-CN": "敲键成就徽章墙",
+    "zh-TW": "敲鍵成就徽章牆",
+    "en-US": "Typing Badge Wall",
+    "ja-JP": "キー入力実績バッジ",
+    "ko-KR": "타이핑 업적 배지",
+    "es-ES": "Muro de Logros",
+    "pt-BR": "Mural de Conquistas",
+    "ru-RU": "Стена достижений",
+    "de-DE": "Tipp-Abzeichenwand"
+  },
+  "tagline": {
+    "zh-CN": "把今天的键鼠次数换成徽章，一枚一枚挂到墙上",
+    "zh-TW": "把今天的鍵鼠次數換成徽章，一枚一枚掛到牆上",
+    "en-US": "Turn today's keystrokes and clicks into badges on a wall",
+    "ja-JP": "今日のキー入力とクリックをバッジに変えて壁に飾ろう",
+    "ko-KR": "오늘의 키 입력과 클릭을 배지로 바꿔 벽에 걸어요",
+    "es-ES": "Convierte tus pulsaciones y clics de hoy en insignias",
+    "pt-BR": "Transforme suas teclas e cliques de hoje em distintivos",
+    "ru-RU": "Превратите сегодняшние нажатия и клики в значки",
+    "de-DE": "Mach aus heutigen Anschlägen und Klicks Abzeichen"
+  },
+  "description": {
+    "zh-CN": "读取宿主本地统计的今日键鼠总次数与最近 90 天历史，自动换算成 8 枚成就徽章：百键起步、千键手速、五千耐力、万键之王、鼠标狂人、七日连击、十万累计、周末打工。已解锁的徽章彩色点亮，未解锁的保持灰色并显示进度。徽章墙可以导出成 PNG 分享，也能看到你此刻养的猫站在墙前。只使用汇总数字，不读取任何按键内容，100% 本地离线。",
+    "zh-TW": "讀取宿主本機統計的今日鍵鼠總次數與最近 90 天歷史，自動換算成 8 枚成就徽章：百鍵起步、千鍵手速、五千耐力、萬鍵之王、滑鼠狂人、七日連擊、十萬累計、週末打工。已解鎖的徽章彩色點亮，未解鎖的保持灰色並顯示進度。徽章牆可以匯出成 PNG 分享，也能看到你此刻養的貓站在牆前。只使用彙總數字，不讀取任何按鍵內容，100% 本機離線。",
+    "en-US": "Reads the host's local daily keystroke and click totals plus the last 90 days of history, then converts them into 8 badges: first hundred, thousand-keys, five-thousand grind, ten-thousand king, click maniac, seven-day streak, hundred-thousand total, weekend worker. Unlocked badges light up in colour while locked ones stay grey with a progress hint. The wall exports as a PNG, with your own cat standing in front of it. Only aggregated numbers are used, never key contents, fully local and offline.",
+    "ja-JP": "ホストがローカル集計した今日のキー入力・クリック合計と直近90日の履歴から、8つの実績バッジに変換します：百回達成、千回、五千回、一万回の王、クリック中毒、七日連続、累計十万、週末出勤。解除済みはカラー、未解除はグレーで進捗表示。壁はPNG書き出しでき、いま飼っている猫が壁の前に立ちます。使うのは合計値のみで、入力内容は一切読みません。",
+    "ko-KR": "호스트가 로컬에서 집계한 오늘의 키 입력·클릭 합계와 최근 90일 기록을 8개 업적 배지로 바꿉니다: 백 번, 천 번, 오천 번, 만 번의 왕, 클릭 중독, 7일 연속, 누적 10만, 주말 근무. 해금된 배지는 색으로 빛나고 잠긴 배지는 회색으로 진행률을 보여 줍니다. 벽은 PNG로 내보낼 수 있고 지금 키우는 고양이가 벽 앞에 섭니다. 합계 값만 사용하며 입력 내용은 읽지 않습니다.",
+    "es-ES": "Lee los totales diarios de pulsaciones y clics que cuenta el host y el historial de 90 días, y los convierte en 8 insignias: primer centenar, mil teclas, cinco mil, rey de diez mil, maníaco del clic, racha de 7 días, cien mil acumuladas, fin de semana. Las desbloqueadas se encienden en color y las pendientes quedan en gris con su progreso. El muro se exporta en PNG con tu gato delante. Solo se usan cifras agregadas, nunca el contenido.",
+    "pt-BR": "Lê os totais diários de teclas e cliques contados pelo host e o histórico de 90 dias, convertendo tudo em 8 distintivos: primeira centena, mil teclas, cinco mil, rei dos dez mil, viciado em cliques, sequência de 7 dias, cem mil acumuladas e fim de semana. Os conquistados acendem em cor, os pendentes ficam cinza com progresso. O mural é exportado em PNG com o seu gato na frente. Apenas números agregados, nunca o conteúdo.",
+    "ru-RU": "Берёт локальные суточные суммы нажатий и кликов и историю за 90 дней, превращая их в 8 значков: первая сотня, тысяча, пять тысяч, король десяти тысяч, кликоман, серия семь дней, сто тысяч всего, работа в выходные. Полученные значки цветные, остальные серые с прогрессом. Стену можно сохранить в PNG, а перед ней стоит ваш кот. Используются только суммы, без содержимого ввода.",
+    "de-DE": "Liest die lokal gezählten Tageswerte für Anschläge und Klicks sowie 90 Tage Verlauf und macht daraus 8 Abzeichen: erste hundert, tausend Tasten, fünftausend, König der zehntausend, Klick-Fanatiker, sieben Tage Serie, hunderttausend gesamt, Wochenendarbeit. Freigeschaltete leuchten farbig, gesperrte bleiben grau mit Fortschritt. Die Wand lässt sich als PNG exportieren, deine Katze steht davor. Nur Summen, niemals Inhalte."
+  },
+  "privacyNote": {
+    "zh-CN": "100% 本地离线：只读取宿主统计的键鼠总次数，绝不记录按键内容，零网络请求。",
+    "zh-TW": "100% 本機離線：只讀取宿主統計的鍵鼠總次數，絕不記錄按鍵內容，零網路請求。",
+    "en-US": "100% local and offline: only aggregated counts from the host, never key contents, zero network.",
+    "ja-JP": "完全ローカル・オフライン：ホストの合計値のみ読み、入力内容は記録しません。通信ゼロ。",
+    "ko-KR": "100% 로컬 오프라인: 호스트의 합계 값만 읽고 입력 내용은 저장하지 않습니다. 네트워크 없음.",
+    "es-ES": "100% local y sin conexión: solo totales agregados, nunca el contenido, cero red.",
+    "pt-BR": "100% local e offline: apenas totais agregados, nunca o conteúdo, sem rede.",
+    "ru-RU": "100% локально и офлайн: только суммы, без содержимого, без сети.",
+    "de-DE": "100% lokal & offline: nur Summenwerte, niemals Inhalte, kein Netzwerk."
+  }
+}

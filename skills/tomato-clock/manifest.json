@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "tomato-clock",
+  "code": "KCS-TOMATO-CLOCK",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "minClientVersion": "5.2.3",
+  "author": "半夏",
+  "license": "MIT",
+  "official": false,
+  "featured": false,
+  "category": "productivity",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "offlineOnly": true,
+  "permissions": [
+    "pet.snapshot",
+    "pet.meta",
+    "storage.local",
+    "image.export",
+    "pet.reminder"
+  ],
+  "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/tomato-clock",
+  "window": {
+    "width": 480,
+    "height": 700,
+    "resizable": true,
+    "minWidth": 400,
+    "minHeight": 600
+  },
+  "name": {
+    "zh-CN": "猫咪番茄钟",
+    "zh-TW": "貓咪番茄鐘",
+    "en-US": "Cat Pomodoro",
+    "ja-JP": "ねこポモドーロ",
+    "ko-KR": "고양이 뽀모도로",
+    "es-ES": "Pomodoro Felino",
+    "pt-BR": "Pomodoro do Gato",
+    "ru-RU": "Кото-помодоро",
+    "de-DE": "Katzen-Pomodoro"
+  },
+  "tagline": {
+    "zh-CN": "专注 25 分钟，猫在桌前陪你；休息 5 分钟，它先躺给你看",
+    "zh-TW": "專注 25 分鐘，貓在桌前陪你；休息 5 分鐘，牠先躺給你看",
+    "en-US": "25 minutes of focus with your cat at the desk, then a 5-minute break together",
+    "ja-JP": "25分の集中は猫と一緒に、5分の休憩は猫が先に寝て教えてくれる",
+    "ko-KR": "25분 집중은 고양이와 함께, 5분 휴식은 고양이가 먼저 누워 알려줘요",
+    "es-ES": "25 minutos de concentración junto a tu gato y 5 de descanso",
+    "pt-BR": "25 minutos de foco com seu gato e 5 de descanso juntos",
+    "ru-RU": "25 минут фокуса вместе с котом и 5 минут отдыха",
+    "de-DE": "25 Minuten Fokus mit deiner Katze, dann 5 Minuten Pause"
+  },
+  "description": {
+    "zh-CN": "选择 15 / 25 / 45 分钟的专注时长，按下开始，进度环会随着倒计时收拢，你当前养的猫就贴在环心陪你。一轮结束自动切到 5 分钟休息，并在本地提醒；今日完成轮数保存在隔离存储里，关窗再来也不会丢。可以把你和猫的今日战绩导出成 PNG 分享。全部在本地运行，零网络请求，不读取任何按键内容。",
+    "zh-TW": "選擇 15 / 25 / 45 分鐘的專注時長，按下開始，進度環會隨倒數收攏，你現在養的貓就貼在環心陪你。一輪結束自動切到 5 分鐘休息並在本地提醒；今日完成輪數存在隔離儲存裡，關窗再來也不會丟。可以把你和貓的今日戰績匯出成 PNG 分享。全部在本機執行，零網路請求，不讀取按鍵內容。",
+    "en-US": "Pick 15, 25 or 45 minutes, hit start, and the ring closes in as your own cat sits right in the middle of it. Each round auto-switches to a 5-minute break with a local reminder; today's finished rounds persist in isolated storage so closing the window never loses them. Export your session card as a PNG when you want to share it. Everything runs locally with zero network requests and never reads what you type.",
+    "ja-JP": "15／25／45分から選んで開始すると、リングが残り時間に合わせて縮み、いま飼っている猫がリングの中央で寄り添います。1セット終わると自動で5分休憩に切り替わり、ローカルで通知。完了セット数は隔離ストレージに残るので、閉じても消えません。今日の戦績はPNGで書き出せます。すべてローカル動作、通信ゼロ、入力内容は一切読みません。",
+    "ko-KR": "15／25／45분 중 골라 시작하면 링이 남은 시간에 맞춰 줄어들고, 지금 키우는 고양이가 링 한가운데에서 함께합니다. 한 세트가 끝나면 5분 휴식으로 자동 전환되고 로컬에서 알려줍니다. 완료 세트 수는 격리 저장소에 남아 창을 닫아도 사라지지 않습니다. 오늘의 기록은 PNG로 내보낼 수 있습니다. 전부 로컬 실행, 네트워크 요청 없음, 입력 내용은 읽지 않습니다.",
+    "es-ES": "Elige 15, 25 o 45 minutos y pulsa iniciar: el anillo se cierra mientras tu propio gato se sienta en el centro. Al terminar cada ronda pasa sola a 5 minutos de descanso con un aviso local; las rondas completadas se guardan en almacenamiento aislado y no se pierden al cerrar. Puedes exportar la tarjeta del día en PNG. Todo se ejecuta localmente, sin red y sin leer lo que escribes.",
+    "pt-BR": "Escolha 15, 25 ou 45 minutos e comece: o anel fecha conforme o tempo passa e o seu gato fica bem no centro. A cada rodada o app passa sozinho para 5 minutos de descanso com aviso local; as rodadas concluídas ficam em armazenamento isolado e não se perdem ao fechar. Você pode exportar o cartão do dia em PNG. Tudo roda localmente, sem rede e sem ler o que você digita.",
+    "ru-RU": "Выберите 15, 25 или 45 минут и нажмите старт: кольцо сжимается вместе с таймером, а ваш кот сидит в самом центре. После каждого подхода автоматически включается пятиминутный отдых с локальным напоминанием; число завершённых подходов хранится в изолированном хранилище и не пропадает при закрытии. Карточку дня можно сохранить в PNG. Всё работает локально, без сети и без чтения ввода.",
+    "de-DE": "Wähle 15, 25 oder 45 Minuten und starte: Der Ring zieht sich mit dem Countdown zusammen, deine eigene Katze sitzt genau in der Mitte. Nach jeder Runde geht es automatisch in die 5-Minuten-Pause mit lokaler Erinnerung; abgeschlossene Runden bleiben im isolierten Speicher erhalten. Die Tageskarte lässt sich als PNG exportieren. Alles läuft lokal, ohne Netzwerk und ohne Tastatureingaben zu lesen."
+  },
+  "privacyNote": {
+    "zh-CN": "100% 本地离线：不联网、不记录按键内容，只在你自己的隔离存储里保存完成轮数。",
+    "zh-TW": "100% 本機離線：不連網、不記錄按鍵內容，只在自己的隔離儲存裡保存完成輪數。",
+    "en-US": "100% local and offline: no network access, no keystroke contents, only your own isolated counter.",
+    "ja-JP": "完全ローカル・オフライン：通信なし、入力内容の記録なし、完了数だけを自分の隔離ストレージに保存します。",
+    "ko-KR": "100% 로컬 오프라인: 네트워크 없음, 입력 내용 기록 없음, 완료 횟수만 격리 저장소에 보관합니다.",
+    "es-ES": "100% local y sin conexión: sin red, sin registrar pulsaciones, solo tu contador aislado.",
+    "pt-BR": "100% local e offline: sem rede, sem registrar o que você digita, apenas seu contador isolado.",
+    "ru-RU": "100% локально и офлайн: без сети, без записи ввода, только ваш собственный счётчик.",
+    "de-DE": "100% lokal & offline: kein Netzwerk, keine Tastatureingaben, nur dein eigener Zähler."
+  }
+}

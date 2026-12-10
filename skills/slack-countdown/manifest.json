@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "slack-countdown",
+  "code": "KCS-SLACK-COUNTDOWN",
+  "version": "1.0.1",
+  "apiVersion": 1,
+  "minClientVersion": "5.2.3",
+  "author": "半夏",
+  "license": "MIT",
+  "official": false,
+  "featured": false,
+  "category": "productivity",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "offlineOnly": true,
+  "permissions": [
+    "pet.snapshot",
+    "pet.meta",
+    "storage.local",
+    "activity.daily_stats",
+    "image.export",
+    "pet.reminder"
+  ],
+  "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/slack-countdown",
+  "window": {
+    "width": 480,
+    "height": 700,
+    "resizable": true,
+    "minWidth": 410,
+    "minHeight": 600
+  },
+  "name": {
+    "zh-CN": "摸鱼倒计时",
+    "zh-TW": "摸魚倒數計時",
+    "en-US": "Slack Countdown",
+    "ja-JP": "サボりカウントダウン",
+    "ko-KR": "몰래 쉬기 카운트다운",
+    "es-ES": "Cuenta Atrás Relax",
+    "pt-BR": "Contagem do Descanso",
+    "ru-RU": "Отсчёт до конца дня",
+    "de-DE": "Feierabend-Countdown"
+  },
+  "tagline": {
+    "zh-CN": "距离下班还有多久？顺手算出今天已挣多少钱，精确到分",
+    "zh-TW": "距離下班還有多久？順手算出今天已掙多少錢，精確到分",
+    "en-US": "How long until clock-out, and how much you've earned today, to the cent",
+    "ja-JP": "退勤まであと何分？今日すでに稼いだ金額も1円単位で計算",
+    "ko-KR": "퇴근까지 얼마 남았을까, 오늘 번 돈도 1원 단위로 계산",
+    "es-ES": "Cuánto queda para salir y cuánto has ganado hoy, al céntimo",
+    "pt-BR": "Quanto falta para sair e quanto você já ganhou hoje, no centavo",
+    "ru-RU": "Сколько до конца дня и сколько вы уже заработали сегодня, с точностью до копейки",
+    "de-DE": "Wie lange bis Feierabend und wie viel du heute schon verdient hast, auf den Cent"
+  },
+  "description": {
+    "zh-CN": "在本机设好上班时间、下班时间和日薪，界面一边倒计时到点，一边按「日薪 ÷ 当日工时秒数」算出每秒工资，从上班那一刻开始累加，金额四舍五入到分、每秒刷新，到点后定格在整日薪；到点时还会弹一次本地提醒叫你别忘了收工。同时用宿主统计的今日键鼠总量算出一个 0-100 的摸鱼指数：打得越少、干得越轻松，指数越高，猫的反应也跟着变——从「今天真干了不少活」一路到「摸得理直气壮」。今日键鼠数字同步展示，下午茶时段点开看一眼，知道自己今天忙到什么程度、挣到了几块几毛。可以把这天的摸鱼战报导出成 PNG。全部本地离线，只读汇总数字，日薪只存在本机隔离存储。",
+    "zh-TW": "在本機設好上班時間、下班時間和日薪，介面一邊倒數到點，一邊按「日薪 ÷ 當日工時秒數」算出每秒工資，從上班那一刻開始累加，金額四捨五入到分、每秒刷新，到點後定格在整日薪；到點時還會彈一次本機提醒叫你别忘了收工。同時用宿主統計的今日鍵鼠總量算出一個 0-100 的摸魚指數：打得越少、幹得越輕鬆，指數越高，貓的反應也跟著變——從「今天真幹了不少活」一路到「摸得理直氣壯」。今日鍵鼠數字同步展示，下午茶時段點開看一眼，知道自己今天忙到什麼程度、掙到了幾塊幾毛。可以把這天的摸魚戰報匯出成 PNG。全部本機離線，只讀匯總數字，日薪只存在本機隔離儲存。",
+    "en-US": "Set your clock-in time, clock-out time and daily pay locally: the app counts down to clock-out while dividing your daily pay by the length of your shift to get a per-second rate, adding it up from the moment you clock in, rounding to the cent and refreshing every second, then freezing at the full daily pay once the shift is over. It fires one local nudge at clock-out so you actually stop working. Meanwhile the host's daily keystroke and click totals become a 0-100 slack index: the fewer keys you hit, the higher your slack, and your cat reacts along a scale from \"you really worked today\" to \"unapologetically slacking\". Today's counts are shown live, and the daily report exports as a PNG. Fully local, only aggregated numbers; your daily pay stays in local isolated storage.",
+    "ja-JP": "退勤時刻をローカルに設定すると、その時刻までカウントダウンし、終了時にローカル通知で「もう仕事を終えていい」と教えてくれます。さらにホストが集計した今日のキー入力・クリック合計から 0〜100 のサボり指数を算出。打鍵が少ないほど指数は上がり、猫の反応も「今日はかなり働いた」から「堂々とサボっている」まで変化します。出勤・退勤時刻と日給を入力すると、日給÷勤務秒数で1秒あたりの給与を計算し、出勤からの累積額を1円単位に四捨五入して毎秒更新、退勤時に日給で確定します。今日の数値もリアルタイム表示。戦報は PNG で書き出せます。",
+    "ko-KR": "퇴근 시간을 로컬에 설정하면 그때까지 카운트다운하고, 종료 시 로컬 알림으로 일을 마치라고 알려 줍니다. 호스트가 집계한 오늘의 키 입력·클릭 합계로 0~100 몰래 쉬기 지수를 계산합니다. 입력이 적을수록 지수가 높아지고 고양이 반응도 \"오늘 많이 일했네\"에서 \"뻔뻔하게 놀고 있네\"까지 바뀝니다. 출근·퇴근 시각과 일당을 입력하면 초당 급여를 계산해 출근부터 누적 금액을 1원 단위로 반올림해 매초 보여 주고, 퇴근 시 일당으로 확정됩니다. 오늘 수치도 실시간 표시, 전적은 PNG로 내보낼 수 있습니다.",
+    "es-ES": "Configura tu hora de salida en local y la app cuenta atrás hasta ella, con un aviso local para que dejes de trabajar. Mientras tanto, los totales diarios de teclas y clics del host se convierten en un índice de relax de 0 a 100: menos pulsaciones, más relax, y tu gato reacciona desde «hoy trabajaste de verdad» hasta «descanso descarado». Además, con tu hora de entrada, salida y el jornal diario, calcula el sueldo por segundo y muestra lo ya ganado redondeado al céntimo. Los números del día se muestran en vivo y el informe se exporta en PNG.",
+    "pt-BR": "Defina seu horário de saída localmente e o app faz a contagem regressiva, com um aviso local para você parar de trabalhar. Enquanto isso, os totais diários de teclas e cliques do host viram um índice de descanso de 0 a 100: menos teclas, mais descanso, e o gato reage de «hoje você trabalhou de verdade» até «descanso sem vergonha». Com entrada, saída e valor diário, calcula o ganho por segundo e mostra o acumulado arredondado ao centavo. Os números do dia aparecem ao vivo e o relatório sai em PNG.",
+    "ru-RU": "Задайте время окончания работы, и приложение отсчитает до него, а по завершении один раз напомнит остановиться. Тем временем локальные суммы нажатий и кликов превращаются в индекс отдыха от 0 до 100: меньше нажатий — выше индекс, а кот реагирует от «сегодня вы правда работали» до «отдыхаете без стеснения». А по времени прихода, ухода и дневной оплате считается заработок за секунду и накопленная сумма с точностью до копейки. Счётчики дня видны в реальном времени, отчёт сохраняется в PNG.",
+    "de-DE": "Stelle deine Feierabendzeit lokal ein und die App zählt bis dahin herunter, mit einem lokalen Hinweis, damit du wirklich aufhörst. Aus den täglichen Anschlags- und Klick-Summen des Hosts entsteht ein Entspannungsindex von 0 bis 100: weniger Tasten, mehr Ruhe, und deine Katze reagiert von «heute hast du echt gearbeitet» bis «frech entspannt». Mit Arbeitsbeginn, Feierabend und Tageslohn wird der Lohn pro Sekunde berechnet und der bereits verdiente Betrag auf den Cent genau angezeigt. Die Tageszahlen laufen live mit, der Bericht geht als PNG raus."
+  },
+  "privacyNote": {
+    "zh-CN": "100% 本地离线：只读宿主统计的键鼠总次数，绝不记录按键内容，零网络请求；日薪只写在本机技能隔离存储，不会被上传。",
+    "zh-TW": "100% 本機離線：只讀取宿主統計的鍵鼠總次數，絕不記錄按鍵內容，零網路請求；日薪只寫在本機技能隔離儲存，不會被上傳。",
+    "en-US": "100% local and offline: aggregated counts only, never key contents, zero network; your daily pay is stored only in local isolated storage and never uploaded.",
+    "ja-JP": "完全ローカル・オフライン：合計値のみ読み、入力内容は記録しません。通信ゼロ。",
+    "ko-KR": "100% 로컬 오프라인: 합계 값만 읽고 입력 내용은 저장하지 않습니다. 네트워크 없음.",
+    "es-ES": "100% local y sin conexión: solo totales agregados, nunca el contenido, cero red.",
+    "pt-BR": "100% local e offline: apenas totais agregados, nunca o conteúdo, sem rede.",
+    "ru-RU": "100% локально и офлайн: только суммы, без содержимого, без сети.",
+    "de-DE": "100% lokal & offline: nur Summenwerte, niemals Inhalte, kein Netzwerk."
+  }
+}
