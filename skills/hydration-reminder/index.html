@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>喝水久坐提醒</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text" id="brand-text">喝水久坐提醒</span>
+      </div>
+      <div class="topbar-actions">
+        <button type="button" class="icon-btn" id="btn-theme" title="切换深浅色" aria-label="切换深浅色">🌙</button>
+        <button type="button" class="icon-btn" id="btn-settings" title="设置" aria-label="设置">⚙</button>
+      </div>
+    </header>
+
+    <main class="pane">
+      <section class="cat-stage">
+        <div class="cat-visual">
+          <img id="cat-img" class="hidden" alt="你此刻正在养的猫" draggable="false" />
+          <div class="cat-fallback" id="cat-fallback" aria-hidden="true">🐾</div>
+        </div>
+        <div class="cat-caption" id="cat-caption">小黑猫陪你打卡</div>
+      </section>
+
+      <div class="off-hours hidden" id="off-hours" role="status">💤 休息中 · 提醒已暂停</div>
+
+      <section class="progress-card">
+        <div class="progress-head">
+          <div class="progress-left">
+            <span class="progress-value"><span id="stat-ml">0</span><span class="unit">ml</span></span>
+            <span class="progress-label" id="label-progress">今日饮水</span>
+          </div>
+          <div class="progress-right">
+            <span class="goal-text" id="stat-goal">目标 2000ml</span>
+            <span class="percent-text" id="stat-percent">0%</span>
+          </div>
+        </div>
+        <div class="bar"><div class="bar-fill" id="bar-fill"></div></div>
+      </section>
+
+      <section class="drink-picker">
+        <div class="section-title" id="label-drink-type">选择饮品</div>
+        <div class="drink-grid" id="drink-grid"></div>
+        <button type="button" class="ghost small" id="btn-drink-toggle">展开全部</button>
+        <div class="amount-row">
+          <span class="section-title" id="label-amount">容量</span>
+          <div class="amount-chips" id="amount-chips"></div>
+        </div>
+        <button type="button" class="primary wide" id="btn-log">💧 记一杯</button>
+        <div class="recent" id="recent-list"></div>
+      </section>
+
+      <section class="countdown-row">
+        <div class="countdown-card" id="card-drink">
+          <span class="countdown-icon" aria-hidden="true">💧</span>
+          <div class="countdown-info">
+            <div class="countdown-label" id="label-drink">下次喝水</div>
+            <div class="countdown-time" id="countdown-drink">--:--</div>
+          </div>
+        </div>
+        <div class="countdown-card" id="card-stand">
+          <span class="countdown-icon" aria-hidden="true">🚶</span>
+          <div class="countdown-info">
+            <div class="countdown-label" id="label-stand">下次起身</div>
+            <div class="countdown-time" id="countdown-stand">--:--</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-grid">
+        <div class="stat-cell">
+          <span class="stat-value" id="stat-stand">0</span>
+          <span class="stat-label" id="label-stand-count">今日起身(次)</span>
+        </div>
+        <div class="stat-cell">
+          <span class="stat-value" id="stat-streak">0</span>
+          <span class="stat-label" id="label-streak">连续打卡(天)</span>
+        </div>
+        <div class="stat-cell">
+          <span class="stat-value" id="stat-count">0</span>
+          <span class="stat-label" id="label-count">今日补水(次)</span>
+        </div>
+      </section>
+
+      <section class="actions">
+        <button type="button" class="primary" id="btn-stand">🚶 起身</button>
+      </section>
+
+      <section class="settings hidden" id="settings-panel">
+        <div class="field">
+          <label for="in-drink-min" id="label-drink-min">喝水间隔(分钟)</label>
+          <input id="in-drink-min" type="number" min="5" max="240" step="5" inputmode="numeric" />
+        </div>
+        <div class="field">
+          <label for="in-stand-min" id="label-stand-min">久坐间隔(分钟)</label>
+          <input id="in-stand-min" type="number" min="5" max="240" step="5" inputmode="numeric" />
+        </div>
+        <div class="field">
+          <label for="in-work-start" id="label-work-start">提醒开始</label>
+          <input id="in-work-start" type="time" />
+        </div>
+        <div class="field">
+          <label for="in-work-end" id="label-work-end">提醒结束</label>
+          <input id="in-work-end" type="time" />
+        </div>
+        <div class="field">
+          <label for="in-goal" id="label-goal">每日饮水目标(ml)</label>
+          <input id="in-goal" type="number" min="500" max="8000" step="50" inputmode="numeric" />
+        </div>
+        <div class="field">
+          <label for="in-weight" id="label-weight">体重(kg，选填)</label>
+          <input id="in-weight" type="number" min="20" max="300" step="0.5" inputmode="decimal" />
+        </div>
+        <div class="field-hint" id="label-weight-hint">建议饮水量 ≈ 体重 × 35ml</div>
+        <div class="field-col">
+          <label id="label-theme">主题</label>
+          <div class="seg" id="theme-seg"></div>
+        </div>
+        <div class="field-col">
+          <label id="label-accent">强调色</label>
+          <div class="swatches" id="accent-swatches"></div>
+        </div>
+        <div class="settings-actions">
+          <button type="button" class="ghost" id="btn-reset">恢复默认</button>
+          <button type="button" class="primary" id="btn-save">保存</button>
+        </div>
+      </section>
+
+      <section class="export-bar">
+        <button type="button" class="primary" id="btn-copy-img">复制分享图</button>
+        <button type="button" class="ghost" id="btn-save-img">保存 PNG</button>
+      </section>
+
+      <footer class="foot">
+        <span class="privacy-pill" id="privacy-pill">🔒 纯本地 · 零联网</span>
+      </footer>
+
+      <div class="toast hidden" id="toast" role="status"></div>
+    </main>
+  </div>
+  <script src="./skill.js"></script>
+</body>
+</html>

@@ -172,6 +172,143 @@
     },
     {
       "schemaVersion": 1,
+      "id": "hydration-reminder",
+      "code": "KCS-HYDRATE",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minClientVersion": "5.2.3",
+      "author": "Yus.",
+      "license": "MIT",
+      "official": false,
+      "featured": false,
+      "category": "health",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "offlineOnly": true,
+      "permissions": [
+        "pet.snapshot",
+        "pet.meta",
+        "storage.local",
+        "image.export"
+      ],
+      "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/hydration-reminder",
+      "window": {
+        "width": 420,
+        "height": 800,
+        "resizable": true,
+        "minWidth": 360,
+        "minHeight": 560
+      },
+      "name": {
+        "zh-CN": "喝水久坐提醒",
+        "en-US": "Hydration & Break Reminder"
+      },
+      "tagline": {
+        "zh-CN": "20 种饮品 + 喝水量记录 + 喝水久坐提醒，支持深色主题，猫猫陪你打卡",
+        "en-US": "20 drink types, volume tracking, water & stretch reminders, dark theme — with your cat"
+      },
+      "description": {
+        "zh-CN": "一个轻量的本地喝水记录与健康提醒助手：内置白水、气泡水、柠檬水、蜂蜜水、茶、花茶、红茶、咖啡、牛奶、豆浆、酸奶、果汁、椰子水、苏打水、运动饮料、能量饮料、奶茶、可可、电解质水、汤等 20 种饮品（可展开/收起），每种可自定义容量（100–500ml），自动累计今日饮水量并按每日推荐目标（默认 2000ml，可按体重估算）显示进度；同时按你设置的间隔提醒喝水与起身，只在工作时段生效。界面支持浅色/深色/跟随系统主题与多款强调色。面板顶部实拍你此刻正在养的猫，点「记一杯」或「起身」打卡，并能一键导出带猫咪的高清分享图。全部数据只存本机隔离存储，纯离线运行，不联网、不读取任何按键内容。",
+        "en-US": "A lightweight local hydration tracker and wellness reminder: 20 built-in drink types (water, sparkling water, lemon water, honey water, tea, flower tea, black tea, coffee, milk, soy milk, yogurt, juice, coconut water, soda, sports drink, energy drink, milk tea, cocoa, electrolyte water, soup) with an expandable/collapsible picker and custom serving sizes (100–500ml). It totals your daily intake against a recommended goal (2000ml by default, estimable from body weight), reminds you to drink and stand up on your own schedule during work hours, and offers light/dark/system themes plus accent colors. The panel snapshots your current cat, logs drinks and breaks in one tap, tracks your streak, and exports a crisp share card. All data stays in local sandboxed storage, fully offline, with zero network access and no keystroke reading."
+      },
+      "privacyNote": {
+        "zh-CN": "100% 纯本地离线：仅保存提醒间隔、工作时段、主题与今日饮水/起身数字，猫的截图只在面板内显示、不落盘也不上传；不联网、不读取任何按键或窗口信息。",
+        "en-US": "100% local & offline: only your reminder schedule, theme and daily water/break counters are stored; the cat snapshot renders in the panel only and is never saved or uploaded. No network, no keystroke or window data."
+      },
+      "sourcePath": "skills/hydration-reminder",
+      "packFile": "packs/hydration-reminder@1.0.0.kcskill.json",
+      "packSha256": "83c90320a0e0ed2cdd2a82be027f5443a3eab206ed37179befac0debd4e309a0",
+      "packBytes": 85189,
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\">\n  <rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#eaf5ff\"/>\n  <path d=\"M20 23h24l-3.2 27.5h-17.6L20 23z\" fill=\"#c7e8fb\"/>\n  <path d=\"M23 30.5l1.5 20h15l1.5-20z\" fill=\"#7fc4ef\"/>\n  <path d=\"M25.4 20.5h13.2l-1.6 2.5H27l-1.6-2.5z\" fill=\"#e4f4fd\"/>\n  <path d=\"M44 9.5a5.6 5.6 0 0 1-5.6 6.6 5.6 5.6 0 0 0 5.6 6.6\" fill=\"none\" stroke=\"#3f9fe0\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <circle cx=\"30\" cy=\"36\" r=\"2\" fill=\"#ffffff\" opacity=\"0.95\"/>\n  <circle cx=\"35\" cy=\"42\" r=\"1.6\" fill=\"#ffffff\" opacity=\"0.9\"/>\n</svg>"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "key-badges",
+      "code": "KCS-KEY-BADGES",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minClientVersion": "5.2.3",
+      "author": "半夏",
+      "license": "MIT",
+      "official": false,
+      "featured": false,
+      "category": "productivity",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "offlineOnly": true,
+      "permissions": [
+        "activity.daily_stats",
+        "pet.snapshot",
+        "pet.meta",
+        "storage.local",
+        "image.export"
+      ],
+      "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/key-badges",
+      "window": {
+        "width": 520,
+        "height": 740,
+        "resizable": true,
+        "minWidth": 430,
+        "minHeight": 620
+      },
+      "name": {
+        "zh-CN": "敲键成就徽章墙",
+        "zh-TW": "敲鍵成就徽章牆",
+        "en-US": "Typing Badge Wall",
+        "ja-JP": "キー入力実績バッジ",
+        "ko-KR": "타이핑 업적 배지",
+        "es-ES": "Muro de Logros",
+        "pt-BR": "Mural de Conquistas",
+        "ru-RU": "Стена достижений",
+        "de-DE": "Tipp-Abzeichenwand"
+      },
+      "tagline": {
+        "zh-CN": "把今天的键鼠次数换成徽章，一枚一枚挂到墙上",
+        "zh-TW": "把今天的鍵鼠次數換成徽章，一枚一枚掛到牆上",
+        "en-US": "Turn today's keystrokes and clicks into badges on a wall",
+        "ja-JP": "今日のキー入力とクリックをバッジに変えて壁に飾ろう",
+        "ko-KR": "오늘의 키 입력과 클릭을 배지로 바꿔 벽에 걸어요",
+        "es-ES": "Convierte tus pulsaciones y clics de hoy en insignias",
+        "pt-BR": "Transforme suas teclas e cliques de hoje em distintivos",
+        "ru-RU": "Превратите сегодняшние нажатия и клики в значки",
+        "de-DE": "Mach aus heutigen Anschlägen und Klicks Abzeichen"
+      },
+      "description": {
+        "zh-CN": "读取宿主本地统计的今日键鼠总次数与最近 90 天历史，自动换算成 8 枚成就徽章：百键起步、千键手速、五千耐力、万键之王、鼠标狂人、七日连击、十万累计、周末打工。已解锁的徽章彩色点亮，未解锁的保持灰色并显示进度。徽章墙可以导出成 PNG 分享，也能看到你此刻养的猫站在墙前。只使用汇总数字，不读取任何按键内容，100% 本地离线。",
+        "zh-TW": "讀取宿主本機統計的今日鍵鼠總次數與最近 90 天歷史，自動換算成 8 枚成就徽章：百鍵起步、千鍵手速、五千耐力、萬鍵之王、滑鼠狂人、七日連擊、十萬累計、週末打工。已解鎖的徽章彩色點亮，未解鎖的保持灰色並顯示進度。徽章牆可以匯出成 PNG 分享，也能看到你此刻養的貓站在牆前。只使用彙總數字，不讀取任何按鍵內容，100% 本機離線。",
+        "en-US": "Reads the host's local daily keystroke and click totals plus the last 90 days of history, then converts them into 8 badges: first hundred, thousand-keys, five-thousand grind, ten-thousand king, click maniac, seven-day streak, hundred-thousand total, weekend worker. Unlocked badges light up in colour while locked ones stay grey with a progress hint. The wall exports as a PNG, with your own cat standing in front of it. Only aggregated numbers are used, never key contents, fully local and offline.",
+        "ja-JP": "ホストがローカル集計した今日のキー入力・クリック合計と直近90日の履歴から、8つの実績バッジに変換します：百回達成、千回、五千回、一万回の王、クリック中毒、七日連続、累計十万、週末出勤。解除済みはカラー、未解除はグレーで進捗表示。壁はPNG書き出しでき、いま飼っている猫が壁の前に立ちます。使うのは合計値のみで、入力内容は一切読みません。",
+        "ko-KR": "호스트가 로컬에서 집계한 오늘의 키 입력·클릭 합계와 최근 90일 기록을 8개 업적 배지로 바꿉니다: 백 번, 천 번, 오천 번, 만 번의 왕, 클릭 중독, 7일 연속, 누적 10만, 주말 근무. 해금된 배지는 색으로 빛나고 잠긴 배지는 회색으로 진행률을 보여 줍니다. 벽은 PNG로 내보낼 수 있고 지금 키우는 고양이가 벽 앞에 섭니다. 합계 값만 사용하며 입력 내용은 읽지 않습니다.",
+        "es-ES": "Lee los totales diarios de pulsaciones y clics que cuenta el host y el historial de 90 días, y los convierte en 8 insignias: primer centenar, mil teclas, cinco mil, rey de diez mil, maníaco del clic, racha de 7 días, cien mil acumuladas, fin de semana. Las desbloqueadas se encienden en color y las pendientes quedan en gris con su progreso. El muro se exporta en PNG con tu gato delante. Solo se usan cifras agregadas, nunca el contenido.",
+        "pt-BR": "Lê os totais diários de teclas e cliques contados pelo host e o histórico de 90 dias, convertendo tudo em 8 distintivos: primeira centena, mil teclas, cinco mil, rei dos dez mil, viciado em cliques, sequência de 7 dias, cem mil acumuladas e fim de semana. Os conquistados acendem em cor, os pendentes ficam cinza com progresso. O mural é exportado em PNG com o seu gato na frente. Apenas números agregados, nunca o conteúdo.",
+        "ru-RU": "Берёт локальные суточные суммы нажатий и кликов и историю за 90 дней, превращая их в 8 значков: первая сотня, тысяча, пять тысяч, король десяти тысяч, кликоман, серия семь дней, сто тысяч всего, работа в выходные. Полученные значки цветные, остальные серые с прогрессом. Стену можно сохранить в PNG, а перед ней стоит ваш кот. Используются только суммы, без содержимого ввода.",
+        "de-DE": "Liest die lokal gezählten Tageswerte für Anschläge und Klicks sowie 90 Tage Verlauf und macht daraus 8 Abzeichen: erste hundert, tausend Tasten, fünftausend, König der zehntausend, Klick-Fanatiker, sieben Tage Serie, hunderttausend gesamt, Wochenendarbeit. Freigeschaltete leuchten farbig, gesperrte bleiben grau mit Fortschritt. Die Wand lässt sich als PNG exportieren, deine Katze steht davor. Nur Summen, niemals Inhalte."
+      },
+      "privacyNote": {
+        "zh-CN": "100% 本地离线：只读取宿主统计的键鼠总次数，绝不记录按键内容，零网络请求。",
+        "zh-TW": "100% 本機離線：只讀取宿主統計的鍵鼠總次數，絕不記錄按鍵內容，零網路請求。",
+        "en-US": "100% local and offline: only aggregated counts from the host, never key contents, zero network.",
+        "ja-JP": "完全ローカル・オフライン：ホストの合計値のみ読み、入力内容は記録しません。通信ゼロ。",
+        "ko-KR": "100% 로컬 오프라인: 호스트의 합계 값만 읽고 입력 내용은 저장하지 않습니다. 네트워크 없음.",
+        "es-ES": "100% local y sin conexión: solo totales agregados, nunca el contenido, cero red.",
+        "pt-BR": "100% local e offline: apenas totais agregados, nunca o conteúdo, sem rede.",
+        "ru-RU": "100% локально и офлайн: только суммы, без содержимого, без сети.",
+        "de-DE": "100% lokal & offline: nur Summenwerte, niemals Inhalte, kein Netzwerk."
+      },
+      "sourcePath": "skills/key-badges",
+      "packFile": "packs/key-badges@1.0.0.kcskill.json",
+      "packSha256": "788016b76fa2d29870830940525fceb85e98ace9b50fbfa5b28b3a515dd4d2c4",
+      "packBytes": 33107,
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"9.6\" r=\"5.6\" fill=\"rgba(240,198,116,0.24)\" />\n  <path d=\"M12 6.2l1.1 2.2 2.4.35-1.75 1.7.42 2.4-2.17-1.14-2.17 1.14.42-2.4-1.75-1.7 2.4-.35z\" />\n  <path d=\"M8.4 14.6L7 21l5-2.4 5 2.4-1.4-6.4\" />\n</svg>"
+    },
+    {
+      "schemaVersion": 1,
       "id": "salary-report",
       "code": "KCS-SALARY",
       "version": "1.0.1",
@@ -230,6 +367,173 @@
       "packSha256": "8692f4f21275d0124e422f0cb66f7533882882c6859f173da59b29b03708cf47",
       "packBytes": 49103,
       "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Salary\">\n  <defs>\n    <linearGradient id=\"g\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#d9ff5e\"/>\n      <stop offset=\"100%\" stop-color=\"#7ce38b\"/>\n    </linearGradient>\n  </defs>\n  <circle cx=\"32\" cy=\"32\" r=\"30\" fill=\"url(#g)\"/>\n  <circle cx=\"32\" cy=\"32\" r=\"23\" fill=\"#16181f\"/>\n  <path d=\"M20 20 L32 34 L44 20\" fill=\"none\" stroke=\"#c8f538\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path d=\"M32 34 L32 48\" stroke=\"#c8f538\" stroke-width=\"3.4\" stroke-linecap=\"round\"/>\n  <path d=\"M23 37 L41 37\" stroke=\"#c8f538\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n  <path d=\"M23 43 L41 43\" stroke=\"#c8f538\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n</svg>"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "slack-countdown",
+      "code": "KCS-SLACK-COUNTDOWN",
+      "version": "1.0.1",
+      "apiVersion": 1,
+      "minClientVersion": "5.2.3",
+      "author": "半夏",
+      "license": "MIT",
+      "official": false,
+      "featured": false,
+      "category": "productivity",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "offlineOnly": true,
+      "permissions": [
+        "pet.snapshot",
+        "pet.meta",
+        "storage.local",
+        "activity.daily_stats",
+        "image.export",
+        "pet.reminder"
+      ],
+      "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/slack-countdown",
+      "window": {
+        "width": 480,
+        "height": 700,
+        "resizable": true,
+        "minWidth": 410,
+        "minHeight": 600
+      },
+      "name": {
+        "zh-CN": "摸鱼倒计时",
+        "zh-TW": "摸魚倒數計時",
+        "en-US": "Slack Countdown",
+        "ja-JP": "サボりカウントダウン",
+        "ko-KR": "몰래 쉬기 카운트다운",
+        "es-ES": "Cuenta Atrás Relax",
+        "pt-BR": "Contagem do Descanso",
+        "ru-RU": "Отсчёт до конца дня",
+        "de-DE": "Feierabend-Countdown"
+      },
+      "tagline": {
+        "zh-CN": "距离下班还有多久？顺手算出今天已挣多少钱，精确到分",
+        "zh-TW": "距離下班還有多久？順手算出今天已掙多少錢，精確到分",
+        "en-US": "How long until clock-out, and how much you've earned today, to the cent",
+        "ja-JP": "退勤まであと何分？今日すでに稼いだ金額も1円単位で計算",
+        "ko-KR": "퇴근까지 얼마 남았을까, 오늘 번 돈도 1원 단위로 계산",
+        "es-ES": "Cuánto queda para salir y cuánto has ganado hoy, al céntimo",
+        "pt-BR": "Quanto falta para sair e quanto você já ganhou hoje, no centavo",
+        "ru-RU": "Сколько до конца дня и сколько вы уже заработали сегодня, с точностью до копейки",
+        "de-DE": "Wie lange bis Feierabend und wie viel du heute schon verdient hast, auf den Cent"
+      },
+      "description": {
+        "zh-CN": "在本机设好上班时间、下班时间和日薪，界面一边倒计时到点，一边按「日薪 ÷ 当日工时秒数」算出每秒工资，从上班那一刻开始累加，金额四舍五入到分、每秒刷新，到点后定格在整日薪；到点时还会弹一次本地提醒叫你别忘了收工。同时用宿主统计的今日键鼠总量算出一个 0-100 的摸鱼指数：打得越少、干得越轻松，指数越高，猫的反应也跟着变——从「今天真干了不少活」一路到「摸得理直气壮」。今日键鼠数字同步展示，下午茶时段点开看一眼，知道自己今天忙到什么程度、挣到了几块几毛。可以把这天的摸鱼战报导出成 PNG。全部本地离线，只读汇总数字，日薪只存在本机隔离存储。",
+        "zh-TW": "在本機設好上班時間、下班時間和日薪，介面一邊倒數到點，一邊按「日薪 ÷ 當日工時秒數」算出每秒工資，從上班那一刻開始累加，金額四捨五入到分、每秒刷新，到點後定格在整日薪；到點時還會彈一次本機提醒叫你别忘了收工。同時用宿主統計的今日鍵鼠總量算出一個 0-100 的摸魚指數：打得越少、幹得越輕鬆，指數越高，貓的反應也跟著變——從「今天真幹了不少活」一路到「摸得理直氣壯」。今日鍵鼠數字同步展示，下午茶時段點開看一眼，知道自己今天忙到什麼程度、掙到了幾塊幾毛。可以把這天的摸魚戰報匯出成 PNG。全部本機離線，只讀匯總數字，日薪只存在本機隔離儲存。",
+        "en-US": "Set your clock-in time, clock-out time and daily pay locally: the app counts down to clock-out while dividing your daily pay by the length of your shift to get a per-second rate, adding it up from the moment you clock in, rounding to the cent and refreshing every second, then freezing at the full daily pay once the shift is over. It fires one local nudge at clock-out so you actually stop working. Meanwhile the host's daily keystroke and click totals become a 0-100 slack index: the fewer keys you hit, the higher your slack, and your cat reacts along a scale from \"you really worked today\" to \"unapologetically slacking\". Today's counts are shown live, and the daily report exports as a PNG. Fully local, only aggregated numbers; your daily pay stays in local isolated storage.",
+        "ja-JP": "退勤時刻をローカルに設定すると、その時刻までカウントダウンし、終了時にローカル通知で「もう仕事を終えていい」と教えてくれます。さらにホストが集計した今日のキー入力・クリック合計から 0〜100 のサボり指数を算出。打鍵が少ないほど指数は上がり、猫の反応も「今日はかなり働いた」から「堂々とサボっている」まで変化します。出勤・退勤時刻と日給を入力すると、日給÷勤務秒数で1秒あたりの給与を計算し、出勤からの累積額を1円単位に四捨五入して毎秒更新、退勤時に日給で確定します。今日の数値もリアルタイム表示。戦報は PNG で書き出せます。",
+        "ko-KR": "퇴근 시간을 로컬에 설정하면 그때까지 카운트다운하고, 종료 시 로컬 알림으로 일을 마치라고 알려 줍니다. 호스트가 집계한 오늘의 키 입력·클릭 합계로 0~100 몰래 쉬기 지수를 계산합니다. 입력이 적을수록 지수가 높아지고 고양이 반응도 \"오늘 많이 일했네\"에서 \"뻔뻔하게 놀고 있네\"까지 바뀝니다. 출근·퇴근 시각과 일당을 입력하면 초당 급여를 계산해 출근부터 누적 금액을 1원 단위로 반올림해 매초 보여 주고, 퇴근 시 일당으로 확정됩니다. 오늘 수치도 실시간 표시, 전적은 PNG로 내보낼 수 있습니다.",
+        "es-ES": "Configura tu hora de salida en local y la app cuenta atrás hasta ella, con un aviso local para que dejes de trabajar. Mientras tanto, los totales diarios de teclas y clics del host se convierten en un índice de relax de 0 a 100: menos pulsaciones, más relax, y tu gato reacciona desde «hoy trabajaste de verdad» hasta «descanso descarado». Además, con tu hora de entrada, salida y el jornal diario, calcula el sueldo por segundo y muestra lo ya ganado redondeado al céntimo. Los números del día se muestran en vivo y el informe se exporta en PNG.",
+        "pt-BR": "Defina seu horário de saída localmente e o app faz a contagem regressiva, com um aviso local para você parar de trabalhar. Enquanto isso, os totais diários de teclas e cliques do host viram um índice de descanso de 0 a 100: menos teclas, mais descanso, e o gato reage de «hoje você trabalhou de verdade» até «descanso sem vergonha». Com entrada, saída e valor diário, calcula o ganho por segundo e mostra o acumulado arredondado ao centavo. Os números do dia aparecem ao vivo e o relatório sai em PNG.",
+        "ru-RU": "Задайте время окончания работы, и приложение отсчитает до него, а по завершении один раз напомнит остановиться. Тем временем локальные суммы нажатий и кликов превращаются в индекс отдыха от 0 до 100: меньше нажатий — выше индекс, а кот реагирует от «сегодня вы правда работали» до «отдыхаете без стеснения». А по времени прихода, ухода и дневной оплате считается заработок за секунду и накопленная сумма с точностью до копейки. Счётчики дня видны в реальном времени, отчёт сохраняется в PNG.",
+        "de-DE": "Stelle deine Feierabendzeit lokal ein und die App zählt bis dahin herunter, mit einem lokalen Hinweis, damit du wirklich aufhörst. Aus den täglichen Anschlags- und Klick-Summen des Hosts entsteht ein Entspannungsindex von 0 bis 100: weniger Tasten, mehr Ruhe, und deine Katze reagiert von «heute hast du echt gearbeitet» bis «frech entspannt». Mit Arbeitsbeginn, Feierabend und Tageslohn wird der Lohn pro Sekunde berechnet und der bereits verdiente Betrag auf den Cent genau angezeigt. Die Tageszahlen laufen live mit, der Bericht geht als PNG raus."
+      },
+      "privacyNote": {
+        "zh-CN": "100% 本地离线：只读宿主统计的键鼠总次数，绝不记录按键内容，零网络请求；日薪只写在本机技能隔离存储，不会被上传。",
+        "zh-TW": "100% 本機離線：只讀取宿主統計的鍵鼠總次數，絕不記錄按鍵內容，零網路請求；日薪只寫在本機技能隔離儲存，不會被上傳。",
+        "en-US": "100% local and offline: aggregated counts only, never key contents, zero network; your daily pay is stored only in local isolated storage and never uploaded.",
+        "ja-JP": "完全ローカル・オフライン：合計値のみ読み、入力内容は記録しません。通信ゼロ。",
+        "ko-KR": "100% 로컬 오프라인: 합계 값만 읽고 입력 내용은 저장하지 않습니다. 네트워크 없음.",
+        "es-ES": "100% local y sin conexión: solo totales agregados, nunca el contenido, cero red.",
+        "pt-BR": "100% local e offline: apenas totais agregados, nunca o conteúdo, sem rede.",
+        "ru-RU": "100% локально и офлайн: только суммы, без содержимого, без сети.",
+        "de-DE": "100% lokal & offline: nur Summenwerte, niemals Inhalte, kein Netzwerk."
+      },
+      "sourcePath": "skills/slack-countdown",
+      "packFile": "packs/slack-countdown@1.0.1.kcskill.json",
+      "packSha256": "e42559f159096850403d08b5de85d0e8942f3595f37f222c09b0419d4f1f1491",
+      "packBytes": 41693,
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <circle cx=\"12\" cy=\"11\" r=\"6.4\" fill=\"rgba(120,150,220,0.2)\" />\n  <path d=\"M12 6.6v4.6l3 1.8\" />\n  <path d=\"M8.4 3.6c-1.2-.8-1.5-2-1.4-2.8.9.1 2.1.6 2.9 1.5\" />\n  <path d=\"M15.6 3.6c1.2-.8 1.5-2 1.4-2.8-.9.1-2.1.6-2.9 1.5\" />\n  <path d=\"M4.6 20.4c1.6.9 3.5.9 5.1 0\" />\n</svg>"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "tomato-clock",
+      "code": "KCS-TOMATO-CLOCK",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minClientVersion": "5.2.3",
+      "author": "半夏",
+      "license": "MIT",
+      "official": false,
+      "featured": false,
+      "category": "productivity",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "offlineOnly": true,
+      "permissions": [
+        "pet.snapshot",
+        "pet.meta",
+        "storage.local",
+        "image.export",
+        "pet.reminder"
+      ],
+      "sourceUrl": "https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/tomato-clock",
+      "window": {
+        "width": 480,
+        "height": 700,
+        "resizable": true,
+        "minWidth": 400,
+        "minHeight": 600
+      },
+      "name": {
+        "zh-CN": "猫咪番茄钟",
+        "zh-TW": "貓咪番茄鐘",
+        "en-US": "Cat Pomodoro",
+        "ja-JP": "ねこポモドーロ",
+        "ko-KR": "고양이 뽀모도로",
+        "es-ES": "Pomodoro Felino",
+        "pt-BR": "Pomodoro do Gato",
+        "ru-RU": "Кото-помодоро",
+        "de-DE": "Katzen-Pomodoro"
+      },
+      "tagline": {
+        "zh-CN": "专注 25 分钟，猫在桌前陪你；休息 5 分钟，它先躺给你看",
+        "zh-TW": "專注 25 分鐘，貓在桌前陪你；休息 5 分鐘，牠先躺給你看",
+        "en-US": "25 minutes of focus with your cat at the desk, then a 5-minute break together",
+        "ja-JP": "25分の集中は猫と一緒に、5分の休憩は猫が先に寝て教えてくれる",
+        "ko-KR": "25분 집중은 고양이와 함께, 5분 휴식은 고양이가 먼저 누워 알려줘요",
+        "es-ES": "25 minutos de concentración junto a tu gato y 5 de descanso",
+        "pt-BR": "25 minutos de foco com seu gato e 5 de descanso juntos",
+        "ru-RU": "25 минут фокуса вместе с котом и 5 минут отдыха",
+        "de-DE": "25 Minuten Fokus mit deiner Katze, dann 5 Minuten Pause"
+      },
+      "description": {
+        "zh-CN": "选择 15 / 25 / 45 分钟的专注时长，按下开始，进度环会随着倒计时收拢，你当前养的猫就贴在环心陪你。一轮结束自动切到 5 分钟休息，并在本地提醒；今日完成轮数保存在隔离存储里，关窗再来也不会丢。可以把你和猫的今日战绩导出成 PNG 分享。全部在本地运行，零网络请求，不读取任何按键内容。",
+        "zh-TW": "選擇 15 / 25 / 45 分鐘的專注時長，按下開始，進度環會隨倒數收攏，你現在養的貓就貼在環心陪你。一輪結束自動切到 5 分鐘休息並在本地提醒；今日完成輪數存在隔離儲存裡，關窗再來也不會丟。可以把你和貓的今日戰績匯出成 PNG 分享。全部在本機執行，零網路請求，不讀取按鍵內容。",
+        "en-US": "Pick 15, 25 or 45 minutes, hit start, and the ring closes in as your own cat sits right in the middle of it. Each round auto-switches to a 5-minute break with a local reminder; today's finished rounds persist in isolated storage so closing the window never loses them. Export your session card as a PNG when you want to share it. Everything runs locally with zero network requests and never reads what you type.",
+        "ja-JP": "15／25／45分から選んで開始すると、リングが残り時間に合わせて縮み、いま飼っている猫がリングの中央で寄り添います。1セット終わると自動で5分休憩に切り替わり、ローカルで通知。完了セット数は隔離ストレージに残るので、閉じても消えません。今日の戦績はPNGで書き出せます。すべてローカル動作、通信ゼロ、入力内容は一切読みません。",
+        "ko-KR": "15／25／45분 중 골라 시작하면 링이 남은 시간에 맞춰 줄어들고, 지금 키우는 고양이가 링 한가운데에서 함께합니다. 한 세트가 끝나면 5분 휴식으로 자동 전환되고 로컬에서 알려줍니다. 완료 세트 수는 격리 저장소에 남아 창을 닫아도 사라지지 않습니다. 오늘의 기록은 PNG로 내보낼 수 있습니다. 전부 로컬 실행, 네트워크 요청 없음, 입력 내용은 읽지 않습니다.",
+        "es-ES": "Elige 15, 25 o 45 minutos y pulsa iniciar: el anillo se cierra mientras tu propio gato se sienta en el centro. Al terminar cada ronda pasa sola a 5 minutos de descanso con un aviso local; las rondas completadas se guardan en almacenamiento aislado y no se pierden al cerrar. Puedes exportar la tarjeta del día en PNG. Todo se ejecuta localmente, sin red y sin leer lo que escribes.",
+        "pt-BR": "Escolha 15, 25 ou 45 minutos e comece: o anel fecha conforme o tempo passa e o seu gato fica bem no centro. A cada rodada o app passa sozinho para 5 minutos de descanso com aviso local; as rodadas concluídas ficam em armazenamento isolado e não se perdem ao fechar. Você pode exportar o cartão do dia em PNG. Tudo roda localmente, sem rede e sem ler o que você digita.",
+        "ru-RU": "Выберите 15, 25 или 45 минут и нажмите старт: кольцо сжимается вместе с таймером, а ваш кот сидит в самом центре. После каждого подхода автоматически включается пятиминутный отдых с локальным напоминанием; число завершённых подходов хранится в изолированном хранилище и не пропадает при закрытии. Карточку дня можно сохранить в PNG. Всё работает локально, без сети и без чтения ввода.",
+        "de-DE": "Wähle 15, 25 oder 45 Minuten und starte: Der Ring zieht sich mit dem Countdown zusammen, deine eigene Katze sitzt genau in der Mitte. Nach jeder Runde geht es automatisch in die 5-Minuten-Pause mit lokaler Erinnerung; abgeschlossene Runden bleiben im isolierten Speicher erhalten. Die Tageskarte lässt sich als PNG exportieren. Alles läuft lokal, ohne Netzwerk und ohne Tastatureingaben zu lesen."
+      },
+      "privacyNote": {
+        "zh-CN": "100% 本地离线：不联网、不记录按键内容，只在你自己的隔离存储里保存完成轮数。",
+        "zh-TW": "100% 本機離線：不連網、不記錄按鍵內容，只在自己的隔離儲存裡保存完成輪數。",
+        "en-US": "100% local and offline: no network access, no keystroke contents, only your own isolated counter.",
+        "ja-JP": "完全ローカル・オフライン：通信なし、入力内容の記録なし、完了数だけを自分の隔離ストレージに保存します。",
+        "ko-KR": "100% 로컬 오프라인: 네트워크 없음, 입력 내용 기록 없음, 완료 횟수만 격리 저장소에 보관합니다.",
+        "es-ES": "100% local y sin conexión: sin red, sin registrar pulsaciones, solo tu contador aislado.",
+        "pt-BR": "100% local e offline: sem rede, sem registrar o que você digita, apenas seu contador isolado.",
+        "ru-RU": "100% локально и офлайн: без сети, без записи ввода, только ваш собственный счётчик.",
+        "de-DE": "100% lokal & offline: kein Netzwerk, keine Tastatureingaben, nur dein eigener Zähler."
+      },
+      "sourcePath": "skills/tomato-clock",
+      "packFile": "packs/tomato-clock@1.0.0.kcskill.json",
+      "packSha256": "9cde9a90a4617c2702ba086a8b75347d01d71968c51fac2e98f779449244051a",
+      "packBytes": 32648,
+      "iconSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <ellipse cx=\"12\" cy=\"14\" rx=\"7.2\" ry=\"6.4\" fill=\"rgba(235,112,124,0.22)\" />\n  <path d=\"M8.6 7.4c-1.7-1.1-2.4-3-2.3-4.1 1.2.1 2.9.9 3.9 2.1\" />\n  <path d=\"M15.4 7.4c1.7-1.1 2.4-3 2.3-4.1-1.2.1-2.9.9-3.9 2.1\" />\n  <path d=\"M12 4.6c1.5 0 2.7.9 3.4 2.2\" />\n  <circle cx=\"9.4\" cy=\"13.4\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\" />\n  <circle cx=\"14.6\" cy=\"13.4\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\" />\n  <path d=\"M10.6 16.2c.7.9 2.1.9 2.8 0\" />\n  <path d=\"M5 19.4h14\" />\n</svg>"
     },
     {
       "schemaVersion": 1,
