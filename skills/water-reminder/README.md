@@ -43,52 +43,13 @@ KuroCat 开源补水习惯技能：一张浅色补水卡，把你**此刻正在�
 - **不记录任何按键内容、窗口标题或密码框输入**，本技能不接触输入链路；
 - 无广告、无打赏、无付费诱导、无任何统计埋点。
 
-## 提醒机制（两层，如实说明）
-
-KuroCat v5.2.3 的技能引擎未给第三方技能开放「自定义系统通知」接口，所以提醒分两层：
-
-**第一层 · 卡片内（技能自己做）**
+## 提醒机制
 
 - 卡片打开时按设定间隔提醒，间隔计时在每次打卡后重置；
 - 同时猫猫气泡会换成催水文案、手里的杯子晃两下、杯格呼吸；文案随机轮换，连续两次不会重样；
 - 已经是达标状态时不再催，提醒行改显示「猫猫下班了」；
 - 深夜 23:00–08:00 静音；
-- 卡片关闭后这一层自然停止，不会驻留后台，也不产生任何网络请求。
-
-**第二层 · 桌面级（可选的官方 MCP 通道）**
-
-KuroCat 自带本地 MCP 服务（默认 `127.0.0.1:27420`，设置里默认开启），其中的 `trigger_action` 可以让**桌面猫猫直接开口说话**：
-
-```json
-{ "action": "curious", "text": "猫猫提醒：杯子该续了，别等它自己满", "source": "喝水提醒" }
-```
-
-配合一个每 5 分钟跑一次的小脚本，读取本技能的隔离存储（当天饮水量、上次打卡时间、目标、间隔、开关），在「未达标 + 距上次饮水超过间隔 + 不在静音时段」时调用上面的 MCP 接口。这样**卡片关着时，桌面猫猫也会自己走过来提醒你**。
-
-- 这一层完全在技能之外，技能本体依旧零联网、只申请 3 项权限，因此不影响审计；
-- 脚本只**读取**本技能的存储文件，不写入；
-- 实现见仓库 `tools/water-nag/`：`water-nag.ps1`（Windows，无第三方依赖）、`install-water-nag.ps1`（一键装计划任务）、`run-hidden.vbs`（静默启动器，避免每 5 分钟闪一下黑窗口）、`water-nag.mjs`（跨平台）。
-
-**新机器 / 新安装不用改任何设置。** 脚本不写死路径和端口：
-
-- 目录：`KUROCAT_HOME` → `%APPDATA%\kuro-cat-pet` → `~/Library/Application Support/kuro-cat-pet` → `~/.config/kuro-cat-pet` → 绿色版同目录，取第一个有 `settings.json` 的；
-- 端口：`KUROCAT_MCP_URL` / `KUROCAT_MCP_PORT` → `settings.json` 的 `mcpPort` → 默认 `27420` → `27420–27439` 逐个探测；
-- 校验：只有 `tools/list` 里确实有 `trigger_action` 才算找到，避免误连别的本地服务；
-- 结果缓存到状态文件，下次直接用；端口变了会自动重新找。
-
-Windows 一条命令装好（复制到 `%LOCALAPPDATA%` + 注册计划任务 + 自检）：
-
-```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\water-nag\install-water-nag.ps1
-```
-
-先看环境对不对：
-
-```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\water-nag\water-nag.ps1 -Doctor
-```
-
-催水文案按「今天一口没喝 / 超过 2 小时没喝 / 已经 80% / 普通进度」分组，每组 6–8 条随机轮换且避开上一条；界面语言是中文就说中文，是英文就说英文。
+- 卡片关闭后自然停止，不会驻留后台，也不产生任何网络请求。
 
 ## 目录结构
 
@@ -102,8 +63,6 @@ skills/water-reminder/
 └── README.md       # 本文件
 ```
 
-可选的桌面提醒桥在仓库 `tools/water-nag/`，不参与打包，也不进技能包。
-
 ## 本地自检
 
 ```bash
@@ -115,6 +74,7 @@ npm run build
 
 动效全部由纯 CSS `@keyframes` 与 `transform` 实现，不引入第三方动画库，也没有逐帧脚本绘制；系统开启「减少动态效果」（`prefers-reduced-motion: reduce`）时自动关闭。
 
-## 作者
+## 作者与来源
 
-玉帅 · 投稿至腾讯云 CNB `kurocat/KuroCat`（`skills-mirror` 分支）
+- **作者**：玉帅（[@yushuaige](https://github.com/yushuaige)）
+- **社区投稿**：[qianyiai/KuroCat-Skills#2](https://github.com/qianyiai/KuroCat-Skills/pull/2)
