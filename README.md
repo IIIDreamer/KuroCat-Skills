@@ -1,4 +1,4 @@
-# KuroCat Skills（官方开源技能库）
+﻿# KuroCat Skills（官方开源技能库）
 
 > **官方网站**：[https://kurocat.org/skills/](https://kurocat.org/skills/)（谨防仿冒站 `kurocat.net`）
 > **客户端主仓库**：[https://github.com/qianyiai/KuroCat](https://github.com/qianyiai/KuroCat) · 国内镜像 [https://cnb.cool/kurocat/KuroCat](https://cnb.cool/kurocat/KuroCat)
@@ -46,7 +46,7 @@
 | 🗓️ 大小周计算器 (`biweekly-calendar`) | `KCS-BI-WEEK-CALC` | v1.0.0 · API v1 | 设定一周，轻松查出任意日期是大周还是小周 | 颖少 | [skills/biweekly-calendar](skills/biweekly-calendar) |
 | 🐠 猫咪养鱼 (`cat-aquarium`) | `KCS-CAT-AQUARIUM` | v1.0.0 · API v1 | 15 种 1–5 星小鱼、2D/3D 鱼缸，控量投喂、换水、卖鱼与猫咪陪伴 | CJP | [skills/cat-aquarium](skills/cat-aquarium) |
 | 🎱 猫咪台球厅 (`cat-billiards`) | `KCS-CAT-BILLIARDS` | v1.0.0 · API v1 | 九球一桌，猫在旁边看你怎么打 | 野渡 | [skills/cat-billiards](skills/cat-billiards) |
-| 🃏 猫猫抽卡 (`cat-card-gacha`) | `KCS-CAT-GACHA` | v1.2.0 · API v1 | 桌面小挂件：打字赚猫爪币，抽卡收集 24 张猫咪卡牌，让加成反哺产出 | Big Cat Meow | [skills/cat-card-gacha](skills/cat-card-gacha) |
+| 🃏 猫猫抽卡 (`cat-card-gacha`) | `KCS-CAT-GACHA` | v1.3.0 · API v1 | 桌面小挂件：打字赚猫爪币，抽卡收集 500 张真实物件卡牌，让加成反哺产出 | Big Cat Meow | [skills/cat-card-gacha](skills/cat-card-gacha) |
 | 🐤 猫咪抓鸭子 (`cat-catch-duck`) | `KCS-CATCH-DUCK` | v1.0.0 · API v1 | 30 秒点中池塘里的鸭子，用你此刻正在养的猫生成分享图 | 缥缈 | [skills/cat-catch-duck](skills/cat-catch-duck) |
 | 🎄 猫咪圣诞树 (`cat-christmas-tree`) | `KCS-CAT-XMAS-TREE` | v1.2.0 · API v1 | 3D 雪压圣诞树挂件，点树开关 46 颗彩灯，关灯还能攒礼物 | 小白 | [skills/cat-christmas-tree](skills/cat-christmas-tree) |
 | 🍲 猫猫小厨神 (`cat-cook-pot`) | `KCS-CAT-COOK` | v1.1.0 · API v1 | 钓鱼抓鸡腿龙虾，2-3 样下锅选对火候，喂猫成功它会开心，糊锅了它会生气 | 鸽鸽 | [skills/cat-cook-pot](skills/cat-cook-pot) |
